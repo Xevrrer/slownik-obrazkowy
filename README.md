@@ -1,8 +1,10 @@
 # Mówiś – polsko-angielski słownik obrazkowy
 
-[Otwórz słownik](https://mowis-5lu9gf.128.140.127.9.sslip.io) · [Wypróbuj quiz w kategorii „Kolory”](https://mowis-5lu9gf.128.140.127.9.sslip.io/slownik/kolory-po-angielsku)
+[Otwórz słownik](https://mowis-5lu9gf.128.140.127.9.sslip.io) · [Quiz o kolorach](https://mowis-5lu9gf.128.140.127.9.sslip.io/slownik/kolory-po-angielsku) · [Panel administratora](https://mowis-5lu9gf.128.140.127.9.sslip.io/admin)
 
-To edukacyjny fork strony [slownikobrazkowy.pl](https://www.slownikobrazkowy.pl/), przygotowany za zgodą autora. Z opublikowanego frontendu pochodzą układ strony, style, logo, ilustracje, nagrania i treści słownika. Widoki zostały przeniesione do komponentów React. W tym projekcie dodano API, bazę danych i quiz.
+Jesteśmy współtwórcami edukacyjnej wersji słownika Mówiś. Przenieśliśmy widoki do komponentów React, połączyliśmy je z własnym API i bazą MySQL oraz dodaliśmy quiz i panel administratora.
+
+Projekt jest forkiem frontendu Mówiś. Za zgodą autora wykorzystaliśmy układ strony, style, logo, ilustracje, nagrania i treści słownika.
 
 Słownik zawiera 517 słówek w 19 kategoriach. Kliknięcie obrazka odtwarza angielską wymowę. Przeglądarka zapamiętuje odsłuchane słowa w `localStorage`.
 
@@ -33,9 +35,17 @@ Odpowiedź API
 
 Kod obsługi zapytań znajduje się w [server/router.ts](server/router.ts), klient tRPC w [app/api.ts](app/api.ts), a modele bazy w [prisma/schema.prisma](prisma/schema.prisma).
 
+## Panel administratora
+
+Po zalogowaniu można wyszukiwać słówka po polsku i angielsku, filtrować je według kategorii, poprawiać tłumaczenia i zmieniać widoczność kart. Przycisk **Przywróć wersję początkową** przywraca domyślne tłumaczenie i widoczność. Zmiany trafiają do MySQL po kliknięciu **Zapisz zmiany**.
+
+API sprawdza uprawnienia dla listy administracyjnej i zapisu. Sesja jednego administratora trwa godzinę. Kończy ją też wylogowanie, kolejne logowanie lub restart serwera.
+
 ## Uruchomienie lokalne
 
 Potrzebne są Node.js 24 LTS i MySQL 8.4. Utwórz pustą bazę `slownik`, skopiuj plik `.env.example` do `.env` i uzupełnij `DATABASE_URL` własnymi danymi połączenia.
+
+Aby włączyć panel lokalnie, ustaw własne hasło w zmiennej środowiskowej `ADMIN_PASSWORD`. Login to `admin`. Bez tej zmiennej działa tylko część publiczna.
 
 ```sh
 npm ci

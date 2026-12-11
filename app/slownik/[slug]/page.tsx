@@ -43,7 +43,8 @@ export default function StronaKategorii() {
     <p role="status">{blad || "Ładowanie słówek…"} {blad && <a href="/">Wróć do kategorii</a>}</p>
   )
 
-  const procent = Math.round(odsluchane.length / temat.slowa.length * 100)
+  const liczba = temat.slowa.filter(s => odsluchane.includes(s.id)).length
+  const procent = Math.round(liczba / temat.slowa.length * 100)
   return (
     <div className="container mx-auto px-4 py-8">
       <audio ref={audio} />
@@ -53,7 +54,7 @@ export default function StronaKategorii() {
           <div className="h-full bg-accent transition-all duration-300" style={{ width: procent + "%" }} />
         </div>
         <p className="text-lg text-primary/80">
-          Postęp: {procent}% ({odsluchane.length} / {temat.slowa.length} słów)
+          Postęp: {procent}% ({liczba} / {temat.slowa.length} słów)
         </p>
         <button className="przycisk" onClick={() => ustawQuiz(!quiz)}>
           {quiz ? "Wróć do słówek" : "Zagraj w quiz"}

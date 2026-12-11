@@ -25,6 +25,7 @@ model Slowo {
   obrazek       String
   audio         String
   kolejnosc     Int
+  widoczne      Boolean   @default(true)
   kategoriaSlug String
   kategoria     Kategoria @relation(fields: [kategoriaSlug], references: [slug])
 }
