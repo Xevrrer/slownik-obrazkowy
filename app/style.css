@@ -1,0 +1,72 @@
+.aspect-square { aspect-ratio: 1; }
+
+footer a, p a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid #5c7457;
+  outline-offset: 3px;
+}
+
+.przycisk, .odpowiedzi button {
+  padding: 0.65rem 1.4rem;
+  border-radius: 2rem;
+  font-weight: 700;
+}
+
+.przycisk {
+  background: #5c7457;
+  color: white;
+  margin-top: 1rem;
+}
+
+.przycisk:hover { background: #445a40; }
+
+.znak, .glosnik {
+  position: absolute;
+  top: 8px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: white;
+  background: rgb(0 0 0 / 25%);
+}
+
+.znak { left: 8px; width: 32px; height: 32px; }
+.glosnik { right: 8px; width: 40px; height: 40px; }
+button:hover .glosnik { background: rgb(0 0 0 / 45%); }
+
+.quiz {
+  max-width: 700px;
+  margin: auto;
+  padding: 1.5rem;
+  text-align: center;
+  border-radius: 1.5rem;
+  background: #fffaf1;
+  color: #934226;
+}
+
+.quiz h2 { margin: 0.5rem 0 1rem; }
+.quiz img { border-radius: 1rem; margin-bottom: 0.5rem; }
+
+.odpowiedzi {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 1rem auto;
+}
+
+.odpowiedzi button { border: 2px solid; }
+.odpowiedzi button:enabled:hover { background: #f9e3ca; }
+.odpowiedzi button:disabled { cursor: default; }
+.gotowe { background: #5c7457; color: white; }
+
+[role="alert"], [role="status"] {
+  text-align: center;
+  font-weight: 600;
+  color: #934226;
+}

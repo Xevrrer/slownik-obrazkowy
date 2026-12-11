@@ -1,0 +1,3811 @@
+[
+  {
+    "slug": "cyfry-liczby-liczenie-po-angielsku",
+    "nazwa": "cyfry i liczby",
+    "tytul": "Cyfry i liczby po angielsku dla dzieci",
+    "obrazek": "/images/categories/numbers.webp",
+    "naglowek": "Nauka liczenia po angielsku od zera! Poznaj cyfry, liczby i podstawowe działania matematyczne.",
+    "opis": "Zapraszamy do świata liczb w kategorii \"Cyfry i liczby\"! To tutaj Twoje dziecko rozpocznie ekscytującą przygodę z nauką liczenia po angielsku, od podstawowych cyfr po większe liczby. Nasz interaktywny słownik obrazkowy został zaprojektowany tak, aby nauka liczb po angielsku dla dzieci była intuicyjną i radosną zabawą. Dzięki kolorowym ilustracjom i wyraźnym nagraniom wymowy, maluchy z łatwością opanują cyfry po angielsku dla dzieci, takie jak jeden (one), dwa (two), trzy (three), aż po liczby do 20 po angielsku dla dzieci!\nW tej sekcji skupiamy się na tym, jak nauczyć dziecko liczyć po angielsku w sposób przystępny i angażujący. Dzieci poznają nie tylko pojedyncze liczby od 1 do 10 po angielsku, ale także dowiedzą się, jak tworzyć większe liczby i zaczną rozumieć podstawy matematyki w nowym języku. Odkrywanie, jak brzmią liczby po angielsku dla przedszkolaka i starszych dzieci, staje się wspaniałą okazją do rozwijania umiejętności matematycznych i językowych jednocześnie. Nasz słownik obrazkowy liczby to idealne narzędzie wspierające ten proces.\nZachęcamy do wspólnej zabawy z liczeniem! Poznawanie cyfr i liczb po angielsku otwiera drzwi do wielu gier edukacyjnych i codziennych sytuacji, w których można ćwiczyć nowe umiejętności. To fundament, który ułatwi dziecku dalszą edukację i kontakt z językiem angielskim. Zacznijcie naukę liczenia po angielsku z Mówiś już dziś i zobaczcie, jak szybko Wasze pociechy polubią matematyczne wyzwania w języku angielskim!",
+    "slowa": [
+      {
+        "id": "numbers_one",
+        "angielski": "one",
+        "polski": "jeden",
+        "obrazek": "/images/words/number_01.webp",
+        "audio": "/audio/number_01.mp3"
+      },
+      {
+        "id": "numbers_two",
+        "angielski": "two",
+        "polski": "dwa",
+        "obrazek": "/images/words/number_02.webp",
+        "audio": "/audio/number_02.mp3"
+      },
+      {
+        "id": "numbers_three",
+        "angielski": "three",
+        "polski": "trzy",
+        "obrazek": "/images/words/number_03.webp",
+        "audio": "/audio/number_03.mp3"
+      },
+      {
+        "id": "numbers_four",
+        "angielski": "four",
+        "polski": "cztery",
+        "obrazek": "/images/words/number_04.webp",
+        "audio": "/audio/number_04.mp3"
+      },
+      {
+        "id": "numbers_five",
+        "angielski": "five",
+        "polski": "pięć",
+        "obrazek": "/images/words/number_05.webp",
+        "audio": "/audio/number_05.mp3"
+      },
+      {
+        "id": "numbers_six",
+        "angielski": "six",
+        "polski": "sześć",
+        "obrazek": "/images/words/number_06.webp",
+        "audio": "/audio/number_06.mp3"
+      },
+      {
+        "id": "numbers_seven",
+        "angielski": "seven",
+        "polski": "siedem",
+        "obrazek": "/images/words/number_07.webp",
+        "audio": "/audio/number_07.mp3"
+      },
+      {
+        "id": "numbers_eight",
+        "angielski": "eight",
+        "polski": "osiem",
+        "obrazek": "/images/words/number_08.webp",
+        "audio": "/audio/number_08.mp3"
+      },
+      {
+        "id": "numbers_nine",
+        "angielski": "nine",
+        "polski": "dziewięć",
+        "obrazek": "/images/words/number_09.webp",
+        "audio": "/audio/number_09.mp3"
+      },
+      {
+        "id": "numbers_ten",
+        "angielski": "ten",
+        "polski": "dziesięć",
+        "obrazek": "/images/words/number_10.webp",
+        "audio": "/audio/number_10.mp3"
+      },
+      {
+        "id": "numbers_eleven",
+        "angielski": "eleven",
+        "polski": "jedenaście",
+        "obrazek": "/images/words/number_11.webp",
+        "audio": "/audio/number_11.mp3"
+      },
+      {
+        "id": "numbers_twelve",
+        "angielski": "twelve",
+        "polski": "dwanaście",
+        "obrazek": "/images/words/number_12.webp",
+        "audio": "/audio/number_12.mp3"
+      },
+      {
+        "id": "numbers_thirteen",
+        "angielski": "thirteen",
+        "polski": "trzynaście",
+        "obrazek": "/images/words/number_13.webp",
+        "audio": "/audio/number_13.mp3"
+      },
+      {
+        "id": "numbers_fourteen",
+        "angielski": "fourteen",
+        "polski": "czernaście",
+        "obrazek": "/images/words/number_14.webp",
+        "audio": "/audio/number_14.mp3"
+      },
+      {
+        "id": "numbers_fifteen",
+        "angielski": "fifteen",
+        "polski": "piętnaście",
+        "obrazek": "/images/words/number_15.webp",
+        "audio": "/audio/number_15.mp3"
+      },
+      {
+        "id": "numbers_sixteen",
+        "angielski": "sixteen",
+        "polski": "szesnaście",
+        "obrazek": "/images/words/number_16.webp",
+        "audio": "/audio/number_16.mp3"
+      },
+      {
+        "id": "numbers_seventeen",
+        "angielski": "seventeen",
+        "polski": "siedemnaście",
+        "obrazek": "/images/words/number_17.webp",
+        "audio": "/audio/number_17.mp3"
+      },
+      {
+        "id": "numbers_eighteen",
+        "angielski": "eighteen",
+        "polski": "osiemnaście",
+        "obrazek": "/images/words/number_18.webp",
+        "audio": "/audio/number_18.mp3"
+      },
+      {
+        "id": "numbers_nineteen",
+        "angielski": "nineteen",
+        "polski": "dziewiętnaście",
+        "obrazek": "/images/words/number_19.webp",
+        "audio": "/audio/number_19.mp3"
+      },
+      {
+        "id": "numbers_twenty",
+        "angielski": "twenty",
+        "polski": "dwadzieścia",
+        "obrazek": "/images/words/number_20.webp",
+        "audio": "/audio/number_20.mp3"
+      },
+      {
+        "id": "numbers_twenty_one",
+        "angielski": "twenty-one",
+        "polski": "dwadzieścia jeden",
+        "obrazek": "/images/words/number_21.webp",
+        "audio": "/audio/number_21.mp3"
+      },
+      {
+        "id": "numbers_twenty_two",
+        "angielski": "twenty-two",
+        "polski": "dwadzieścia dwa",
+        "obrazek": "/images/words/number_22.webp",
+        "audio": "/audio/number_22.mp3"
+      },
+      {
+        "id": "numbers_twenty_three",
+        "angielski": "twenty-three",
+        "polski": "dwadzieścia trzy",
+        "obrazek": "/images/words/number_23.webp",
+        "audio": "/audio/number_23.mp3"
+      },
+      {
+        "id": "numbers_twenty_four",
+        "angielski": "twenty-four",
+        "polski": "dwadzieścia cztery",
+        "obrazek": "/images/words/number_24.webp",
+        "audio": "/audio/number_24.mp3"
+      },
+      {
+        "id": "numbers_twenty_five",
+        "angielski": "twenty-five",
+        "polski": "dwadzieścia pięć",
+        "obrazek": "/images/words/number_25.webp",
+        "audio": "/audio/number_25.mp3"
+      },
+      {
+        "id": "numbers_twenty_six",
+        "angielski": "twenty-six",
+        "polski": "dwadzieścia sześć",
+        "obrazek": "/images/words/number_26.webp",
+        "audio": "/audio/number_26.mp3"
+      },
+      {
+        "id": "numbers_twenty_seven",
+        "angielski": "twenty-seven",
+        "polski": "dwadzieścia siedem",
+        "obrazek": "/images/words/number_27.webp",
+        "audio": "/audio/number_27.mp3"
+      },
+      {
+        "id": "numbers_twenty_eight",
+        "angielski": "twenty-eight",
+        "polski": "dwadzieścia osiem",
+        "obrazek": "/images/words/number_28.webp",
+        "audio": "/audio/number_28.mp3"
+      },
+      {
+        "id": "numbers_twenty_nine",
+        "angielski": "twenty-nine",
+        "polski": "dwadzieścia dziewięć",
+        "obrazek": "/images/words/number_29.webp",
+        "audio": "/audio/number_29.mp3"
+      },
+      {
+        "id": "numbers_thirty",
+        "angielski": "thirty",
+        "polski": "trzydzieści",
+        "obrazek": "/images/words/number_30.webp",
+        "audio": "/audio/number_30.mp3"
+      },
+      {
+        "id": "numbers_forty",
+        "angielski": "forty",
+        "polski": "czterdzieści",
+        "obrazek": "/images/words/number_40.webp",
+        "audio": "/audio/number_40.mp3"
+      },
+      {
+        "id": "numbers_fifty",
+        "angielski": "fifty",
+        "polski": "pięćdziesiąt",
+        "obrazek": "/images/words/number_50.webp",
+        "audio": "/audio/number_50.mp3"
+      },
+      {
+        "id": "numbers_sixty",
+        "angielski": "sixty",
+        "polski": "sześćdziesiąt",
+        "obrazek": "/images/words/number_60.webp",
+        "audio": "/audio/number_60.mp3"
+      },
+      {
+        "id": "numbers_seventy",
+        "angielski": "seventy",
+        "polski": "siedemdziesiąt",
+        "obrazek": "/images/words/number_70.webp",
+        "audio": "/audio/number_70.mp3"
+      },
+      {
+        "id": "numbers_eighty",
+        "angielski": "eighty",
+        "polski": "osiemdziesiąt",
+        "obrazek": "/images/words/number_80.webp",
+        "audio": "/audio/number_80.mp3"
+      },
+      {
+        "id": "numbers_ninety",
+        "angielski": "ninety",
+        "polski": "dziewięćdziesiąt",
+        "obrazek": "/images/words/number_90.webp",
+        "audio": "/audio/number_90.mp3"
+      },
+      {
+        "id": "numbers_one_hundred",
+        "angielski": "one hundred",
+        "polski": "sto",
+        "obrazek": "/images/words/number_100.webp",
+        "audio": "/audio/number_100.mp3"
+      },
+      {
+        "id": "numbers_numbers",
+        "angielski": "numbers",
+        "polski": "liczby",
+        "obrazek": "/images/words/numbers.webp",
+        "audio": "/audio/numbers.mp3"
+      },
+      {
+        "id": "numbers_plus",
+        "angielski": "plus",
+        "polski": "plus",
+        "obrazek": "/images/words/plus.webp",
+        "audio": "/audio/plus.mp3"
+      },
+      {
+        "id": "numbers_minus",
+        "angielski": "minus",
+        "polski": "minus",
+        "obrazek": "/images/words/minus.webp",
+        "audio": "/audio/minus.mp3"
+      },
+      {
+        "id": "numbers_times",
+        "angielski": "times",
+        "polski": "razy",
+        "obrazek": "/images/words/times.webp",
+        "audio": "/audio/times.mp3"
+      },
+      {
+        "id": "numbers_divided_by",
+        "angielski": "divided by",
+        "polski": "podzielić przez",
+        "obrazek": "/images/words/divided-by.webp",
+        "audio": "/audio/divided-by.mp3"
+      },
+      {
+        "id": "numbers_equals",
+        "angielski": "equals",
+        "polski": "równa się",
+        "obrazek": "/images/words/equals.webp",
+        "audio": "/audio/equals.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "czas-dni-miesiace-pory-roku-po-angielsku",
+    "nazwa": "czas",
+    "tytul": "Czas, dni tygodnia, nazwy miesięcy po angielsku dla dzieci",
+    "obrazek": "/images/categories/time.webp",
+    "naglowek": "Która godzina? Poznaj pory dnia, dni tygodnia, miesiące i inne określenia czasu po angielsku.",
+    "opis": "Witajcie w kategorii, która pomoże Wam opanować czas po angielsku – \"Czas\"! To tutaj Twoje dziecko nauczy się, jak odczytywać zegar, nazywać pory dnia po angielsku, wymieniać dni tygodnia oraz miesiące po angielsku. Nasz interaktywny słownik obrazkowy zamienia naukę czasu po angielsku w ciekawą i angażującą zabawę, idealną dla przedszkolaków i dzieci w wieku szkolnym. Dzięki barwnym ilustracjom i wyraźnym nagraniom wymowy, każde nowe słówko będzie łatwe do zrozumienia i zapamiętania.\nW tej sekcji odpowiemy na pytanie \"Która godzina?\" i wiele innych! Dzieci poznają angielskie nazwy dni tygodnia, od poniedziałku (Monday) do niedzieli (Sunday), a także wszystkie 12 miesięcy po angielsku, zaczynając od stycznia (January) aż po grudzień (December). Odkryjemy również, jak nazywają się 4 pory roku po angielsku: wiosna (spring), lato (summer), jesień (autumn) i zima (winter). Nasz słownik obrazkowy pomoże zrozumieć określenia czasu po angielsku dla dzieci, takie jak rano (morning), popołudnie (afternoon) czy wieczór (evening).\nOpanowanie słownictwa związanego z czasem, dniami tygodnia i miesiącami po angielsku jest kluczowe dla codziennej komunikacji i organizacji. Zachęcamy do wspólnej zabawy z kalendarzem i zegarem! Zobaczcie, jak szybko Wasze pociechy zaczną swobodnie posługiwać się angielskimi dniami tygodnia i miesiącami. To doskonała baza do dalszej nauki języka i lepszego rozumienia otaczającego świata. Rozpocznijcie podróż w czasie z Mówiś już dziś!",
+    "slowa": [
+      {
+        "id": "time_afternoon",
+        "angielski": "afternoon",
+        "polski": "popołudnie",
+        "obrazek": "/images/words/afternoon.webp",
+        "audio": "/audio/afternoon.mp3"
+      },
+      {
+        "id": "time_clock",
+        "angielski": "clock",
+        "polski": "zegar",
+        "obrazek": "/images/words/clock.webp",
+        "audio": "/audio/clock.mp3"
+      },
+      {
+        "id": "time_time",
+        "angielski": "time",
+        "polski": "czas",
+        "obrazek": "/images/words/time.webp",
+        "audio": "/audio/time.mp3"
+      },
+      {
+        "id": "time_day",
+        "angielski": "day",
+        "polski": "dzień",
+        "obrazek": "/images/words/day.webp",
+        "audio": "/audio/day.mp3"
+      },
+      {
+        "id": "time_evening",
+        "angielski": "evening",
+        "polski": "wieczór",
+        "obrazek": "/images/words/evening.webp",
+        "audio": "/audio/evening.mp3"
+      },
+      {
+        "id": "time_morning",
+        "angielski": "morning",
+        "polski": "rano",
+        "obrazek": "/images/words/morning.webp",
+        "audio": "/audio/morning.mp3"
+      },
+      {
+        "id": "time_night",
+        "angielski": "night",
+        "polski": "noc",
+        "obrazek": "/images/words/night.webp",
+        "audio": "/audio/night.mp3"
+      },
+      {
+        "id": "time_today",
+        "angielski": "today",
+        "polski": "dzisiaj",
+        "obrazek": "/images/words/today.webp",
+        "audio": "/audio/today.mp3"
+      },
+      {
+        "id": "time_week",
+        "angielski": "week",
+        "polski": "tydzień",
+        "obrazek": "/images/words/week.webp",
+        "audio": "/audio/week.mp3"
+      },
+      {
+        "id": "time_monday",
+        "angielski": "Monday",
+        "polski": "poniedziałek",
+        "obrazek": "/images/words/monday.webp",
+        "audio": "/audio/monday.mp3"
+      },
+      {
+        "id": "time_tuesday",
+        "angielski": "Tuesday",
+        "polski": "wtorek",
+        "obrazek": "/images/words/tuesday.webp",
+        "audio": "/audio/tuesday.mp3"
+      },
+      {
+        "id": "time_wednesday",
+        "angielski": "Wednesday",
+        "polski": "środa",
+        "obrazek": "/images/words/wednesday.webp",
+        "audio": "/audio/wednesday.mp3"
+      },
+      {
+        "id": "time_thursday",
+        "angielski": "Thursday",
+        "polski": "czwartek",
+        "obrazek": "/images/words/thursday.webp",
+        "audio": "/audio/thursday.mp3"
+      },
+      {
+        "id": "time_friday",
+        "angielski": "Friday",
+        "polski": "piątek",
+        "obrazek": "/images/words/friday.webp",
+        "audio": "/audio/friday.mp3"
+      },
+      {
+        "id": "time_saturday",
+        "angielski": "Saturday",
+        "polski": "sobota",
+        "obrazek": "/images/words/saturday.webp",
+        "audio": "/audio/saturday.mp3"
+      },
+      {
+        "id": "time_sunday",
+        "angielski": "Sunday",
+        "polski": "niedziela",
+        "obrazek": "/images/words/sunday.webp",
+        "audio": "/audio/sunday.mp3"
+      },
+      {
+        "id": "time_weekend",
+        "angielski": "weekend",
+        "polski": "weekend",
+        "obrazek": "/images/words/weekend.webp",
+        "audio": "/audio/weekend.mp3"
+      },
+      {
+        "id": "time_month",
+        "angielski": "month",
+        "polski": "miesiąc",
+        "obrazek": "/images/words/month.webp",
+        "audio": "/audio/month.mp3"
+      },
+      {
+        "id": "time_january",
+        "angielski": "January",
+        "polski": "styczeń",
+        "obrazek": "/images/words/january.webp",
+        "audio": "/audio/january.mp3"
+      },
+      {
+        "id": "time_february",
+        "angielski": "February",
+        "polski": "luty",
+        "obrazek": "/images/words/february.webp",
+        "audio": "/audio/february.mp3"
+      },
+      {
+        "id": "time_march",
+        "angielski": "March",
+        "polski": "marzec",
+        "obrazek": "/images/words/march.webp",
+        "audio": "/audio/march.mp3"
+      },
+      {
+        "id": "time_april",
+        "angielski": "April",
+        "polski": "kwiecień",
+        "obrazek": "/images/words/april.webp",
+        "audio": "/audio/april.mp3"
+      },
+      {
+        "id": "time_may",
+        "angielski": "May",
+        "polski": "maj",
+        "obrazek": "/images/words/may.webp",
+        "audio": "/audio/may.mp3"
+      },
+      {
+        "id": "time_june",
+        "angielski": "June",
+        "polski": "czerwiec",
+        "obrazek": "/images/words/june.webp",
+        "audio": "/audio/june.mp3"
+      },
+      {
+        "id": "time_july",
+        "angielski": "July",
+        "polski": "lipiec",
+        "obrazek": "/images/words/july.webp",
+        "audio": "/audio/july.mp3"
+      },
+      {
+        "id": "time_august",
+        "angielski": "August",
+        "polski": "sierpień",
+        "obrazek": "/images/words/august.webp",
+        "audio": "/audio/august.mp3"
+      },
+      {
+        "id": "time_september",
+        "angielski": "September",
+        "polski": "wrzesień",
+        "obrazek": "/images/words/september.webp",
+        "audio": "/audio/september.mp3"
+      },
+      {
+        "id": "time_october",
+        "angielski": "October",
+        "polski": "październik",
+        "obrazek": "/images/words/october.webp",
+        "audio": "/audio/october.mp3"
+      },
+      {
+        "id": "time_november",
+        "angielski": "November",
+        "polski": "listopad",
+        "obrazek": "/images/words/november.webp",
+        "audio": "/audio/november.mp3"
+      },
+      {
+        "id": "time_december",
+        "angielski": "December",
+        "polski": "grudzień",
+        "obrazek": "/images/words/december.webp",
+        "audio": "/audio/december.mp3"
+      },
+      {
+        "id": "time_year",
+        "angielski": "year",
+        "polski": "rok",
+        "obrazek": "/images/words/year.webp",
+        "audio": "/audio/year.mp3"
+      },
+      {
+        "id": "time_spring",
+        "angielski": "spring",
+        "polski": "wiosna",
+        "obrazek": "/images/words/spring.webp",
+        "audio": "/audio/spring.mp3"
+      },
+      {
+        "id": "time_summer",
+        "angielski": "summer",
+        "polski": "lato",
+        "obrazek": "/images/words/summer.webp",
+        "audio": "/audio/summer.mp3"
+      },
+      {
+        "id": "time_autumn",
+        "angielski": "autumn",
+        "polski": "jesień",
+        "obrazek": "/images/words/autumn.webp",
+        "audio": "/audio/autumn.mp3"
+      },
+      {
+        "id": "time_winter",
+        "angielski": "winter",
+        "polski": "zima",
+        "obrazek": "/images/words/winter.webp",
+        "audio": "/audio/winter.mp3"
+      },
+      {
+        "id": "time_christmas",
+        "angielski": "Christmas",
+        "polski": "Boże Narodzenie",
+        "obrazek": "/images/words/christmas.webp",
+        "audio": "/audio/christmas.mp3"
+      },
+      {
+        "id": "time_easter",
+        "angielski": "Easter",
+        "polski": "Wielkanoc",
+        "obrazek": "/images/words/easter.webp",
+        "audio": "/audio/easter.mp3"
+      },
+      {
+        "id": "time_halloween",
+        "angielski": "Halloween",
+        "polski": "Halloween",
+        "obrazek": "/images/words/halloween.webp",
+        "audio": "/audio/halloween.mp3"
+      },
+      {
+        "id": "time_new_years_day",
+        "angielski": "New Year's Day",
+        "polski": "Nowy Rok",
+        "obrazek": "/images/words/new-years-day.webp",
+        "audio": "/audio/new-years-day.mp3"
+      },
+      {
+        "id": "time_valentines_day",
+        "angielski": "Valentine's Day",
+        "polski": "Walentynki",
+        "obrazek": "/images/words/valentines-day.webp",
+        "audio": "/audio/valentines-day.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "czesci-ciala-po-angielsku",
+    "nazwa": "części ciała",
+    "tytul": "Części ciała po angielsku dla dzieci",
+    "obrazek": "/images/categories/body.webp",
+    "naglowek": "Głowa, ramiona, kolana, pięty! Odkryj angielskie nazwy części ciała z obrazkami i wymową.",
+    "opis": "Witajcie w kategorii, dzięki której Wasze dziecko pozna siebie jeszcze lepiej – tym razem w języku angielskim! W sekcji \"Części ciała\" zabierzemy małych odkrywców w fascynującą podróż po ludzkim ciele, ucząc ich angielskich nazw części ciała. Nasz interaktywny słownik obrazkowy Mówiś sprawia, że nauka części ciała po angielsku staje się wesołą i angażującą zabawą. Dzięki kolorowym, przyjaznym ilustracjom oraz wyraźnym nagraniom, prawidłowa wymowa części ciała po angielsku nie będzie już stanowić żadnego problemu.\nW tej kategorii dzieci odkryją wszystkie części ciała po angielsku, od czubka głowy (head) aż po palce u stóp (toes)! Nauczymy się, jak po angielsku nazywają się oczy (eyes), uszy (ears), nos (nose) i usta (mouth), a także ręce (hands), nogi (legs), brzuch (stomach) i wiele innych. Nasz słownik obrazkowy części ciała pomoże zwizualizować każde nowe słówko, co jest niezwykle pomocne, szczególnie dla najmłodszych uczniów. Przygotowaliśmy zestawienie obejmujące zarówno podstawowe części ciała po angielsku dla dzieci, jak i te bardziej szczegółowe, aby każde dziecko znalazło tu coś dla siebie.\nPoznawanie słówek angielskich dotyczących części ciała to nie tylko ważny element nauki języka, ale także świetny sposób na rozwijanie świadomości własnego ciała i umiejętności jego opisywania. Ta wiedza przyda się podczas zabaw ruchowych, śpiewania piosenek (jak popularne \"Head, Shoulders, Knees, and Toes\") czy w codziennych sytuacjach. Zachęcamy do wspólnego odkrywania i nauki części ciała człowieka po angielsku. Z Mówiś ta przygoda będzie pełna radości i satysfakcji z szybkich postępów!",
+    "slowa": [
+      {
+        "id": "body_arm",
+        "angielski": "arm",
+        "polski": "ręka",
+        "obrazek": "/images/words/arm.webp",
+        "audio": "/audio/arm.mp3"
+      },
+      {
+        "id": "body_back",
+        "angielski": "back",
+        "polski": "plecy",
+        "obrazek": "/images/words/back.webp",
+        "audio": "/audio/back.mp3"
+      },
+      {
+        "id": "body_cheek",
+        "angielski": "cheek",
+        "polski": "policzek",
+        "obrazek": "/images/words/cheek.webp",
+        "audio": "/audio/cheek.mp3"
+      },
+      {
+        "id": "body_chin",
+        "angielski": "chin",
+        "polski": "podbródek",
+        "obrazek": "/images/words/chin.webp",
+        "audio": "/audio/chin.mp3"
+      },
+      {
+        "id": "body_ear",
+        "angielski": "ear",
+        "polski": "ucho",
+        "obrazek": "/images/words/ear.webp",
+        "audio": "/audio/ear.mp3"
+      },
+      {
+        "id": "body_eye",
+        "angielski": "eye",
+        "polski": "oko",
+        "obrazek": "/images/words/eye.webp",
+        "audio": "/audio/eye.mp3"
+      },
+      {
+        "id": "body_face",
+        "angielski": "face",
+        "polski": "twarz",
+        "obrazek": "/images/words/face.webp",
+        "audio": "/audio/face.mp3"
+      },
+      {
+        "id": "body_fingers",
+        "angielski": "fingers",
+        "polski": "palce u rąk",
+        "obrazek": "/images/words/fingers.webp",
+        "audio": "/audio/fingers.mp3"
+      },
+      {
+        "id": "body_foot",
+        "angielski": "foot",
+        "polski": "stopa",
+        "obrazek": "/images/words/foot.webp",
+        "audio": "/audio/foot.mp3"
+      },
+      {
+        "id": "body_hair",
+        "angielski": "hair",
+        "polski": "włosy",
+        "obrazek": "/images/words/hair.webp",
+        "audio": "/audio/hair.mp3"
+      },
+      {
+        "id": "body_hand",
+        "angielski": "hand",
+        "polski": "dłoń",
+        "obrazek": "/images/words/hand.webp",
+        "audio": "/audio/hand.mp3"
+      },
+      {
+        "id": "body_head",
+        "angielski": "head",
+        "polski": "głowa",
+        "obrazek": "/images/words/head.webp",
+        "audio": "/audio/head.mp3"
+      },
+      {
+        "id": "body_knees",
+        "angielski": "knees",
+        "polski": "kolana",
+        "obrazek": "/images/words/knees.webp",
+        "audio": "/audio/knees.mp3"
+      },
+      {
+        "id": "body_leg",
+        "angielski": "leg",
+        "polski": "noga",
+        "obrazek": "/images/words/leg.webp",
+        "audio": "/audio/leg.mp3"
+      },
+      {
+        "id": "body_mouth",
+        "angielski": "mouth",
+        "polski": "usta",
+        "obrazek": "/images/words/mouth.webp",
+        "audio": "/audio/mouth.mp3"
+      },
+      {
+        "id": "body_neck",
+        "angielski": "neck",
+        "polski": "szyja",
+        "obrazek": "/images/words/neck.webp",
+        "audio": "/audio/neck.mp3"
+      },
+      {
+        "id": "body_nose",
+        "angielski": "nose",
+        "polski": "nos",
+        "obrazek": "/images/words/nose.webp",
+        "audio": "/audio/nose.mp3"
+      },
+      {
+        "id": "body_shoulders",
+        "angielski": "shoulders",
+        "polski": "ramiona",
+        "obrazek": "/images/words/shoulders.webp",
+        "audio": "/audio/shoulders.mp3"
+      },
+      {
+        "id": "body_teeth",
+        "angielski": "teeth",
+        "polski": "zęby",
+        "obrazek": "/images/words/teeth.webp",
+        "audio": "/audio/teeth.mp3"
+      },
+      {
+        "id": "body_tongue",
+        "angielski": "tongue",
+        "polski": "język",
+        "obrazek": "/images/words/tongue.webp",
+        "audio": "/audio/tongue.mp3"
+      },
+      {
+        "id": "body_toes",
+        "angielski": "toes",
+        "polski": "palce (u stóp)",
+        "obrazek": "/images/words/toes.webp",
+        "audio": "/audio/toes.mp3"
+      },
+      {
+        "id": "body_tummy",
+        "angielski": "tummy",
+        "polski": "brzuszek",
+        "obrazek": "/images/words/tummy.webp",
+        "audio": "/audio/tummy.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "dom-pomieszczenia-meble-po-angielsku",
+    "nazwa": "dom",
+    "tytul": "Dom po angielsku dla dzieci",
+    "obrazek": "/images/categories/home.webp",
+    "naglowek": "Mój dom po angielsku – odkryj nazwy pomieszczeń, mebli i przedmiotów codziennego użytku.",
+    "opis": "Witajcie w przytulnej kategorii \"Dom\", miejscu, gdzie Twoje dziecko odkryje, jak opisywać swoje otoczenie po angielsku! Nasz interaktywny słownik obrazkowy zamienia naukę słówek związanych z domem w ciekawą przygodę. Dzięki kolorowym ilustracjom i wyraźnym nagraniom wymowy, maluchy z łatwością przyswoją angielskie nazwy pomieszczeń w domu, mebli oraz przedmiotów codziennego użytku. To doskonały sposób, by oswoić dzieci z językiem angielskim w kontekście, który jest im najbliższy.\nW tej sekcji pomożemy odpowiedzieć na pytanie: \"Jak opisać mój dom po angielsku?\". Wspólnie poznamy angielskie nazwy pokoi, takich jak salon (living room), sypialnia (bedroom), kuchnia (kitchen) czy łazienka (bathroom). Odkryjemy także, jak nazywają się poszczególne meble po angielsku dla dzieci – od łóżka (bed) i stołu (table), po szafę (wardrobe) i krzesło (chair). Nasz słownik obrazkowy prezentuje również wyposażenie domu po angielsku, ułatwiając zapamiętywanie nowych słówek. Angielski dla dzieci dotyczący domu staje się tu prosty i przyjemny.\nNauka słownictwa związanego z domem po angielsku to ważny krok w rozwoju językowym każdego dziecka. Pozwala nie tylko opisywać swoje mieszkanie, ale także lepiej rozumieć bajki, piosenki czy rozmowy w języku angielskim. Zachęcamy do wspólnego odkrywania naszej domowej galerii słówek angielskich o domu i cieszenia się z postępów w nauce. Zacznijcie już dziś i zobaczcie, jak szybko Wasze pociechy opanują podstawowe słówka angielskie dotyczące domu!",
+    "slowa": [
+      {
+        "id": "home_armchair",
+        "angielski": "armchair",
+        "polski": "fotel",
+        "obrazek": "/images/words/armchair.webp",
+        "audio": "/audio/armchair.mp3"
+      },
+      {
+        "id": "home_bath",
+        "angielski": "bath",
+        "polski": "wanna",
+        "obrazek": "/images/words/bath.webp",
+        "audio": "/audio/bath.mp3"
+      },
+      {
+        "id": "home_bathroom",
+        "angielski": "bathroom",
+        "polski": "łazienka",
+        "obrazek": "/images/words/bathroom.webp",
+        "audio": "/audio/bathroom.mp3"
+      },
+      {
+        "id": "home_bed",
+        "angielski": "bed",
+        "polski": "łóżko",
+        "obrazek": "/images/words/bed.webp",
+        "audio": "/audio/bed.mp3"
+      },
+      {
+        "id": "home_bedroom",
+        "angielski": "bedroom",
+        "polski": "sypialnia",
+        "obrazek": "/images/words/bedroom.webp",
+        "audio": "/audio/bedroom.mp3"
+      },
+      {
+        "id": "home_box",
+        "angielski": "box",
+        "polski": "pudełko",
+        "obrazek": "/images/words/box.webp",
+        "audio": "/audio/box.mp3"
+      },
+      {
+        "id": "home_chair",
+        "angielski": "chair",
+        "polski": "krzesło",
+        "obrazek": "/images/words/chair.webp",
+        "audio": "/audio/chair.mp3"
+      },
+      {
+        "id": "home_cup",
+        "angielski": "cup",
+        "polski": "filiżanka",
+        "obrazek": "/images/words/cup.webp",
+        "audio": "/audio/cup.mp3"
+      },
+      {
+        "id": "home_cupboard",
+        "angielski": "cupboard",
+        "polski": "szafka",
+        "obrazek": "/images/words/cupboard.webp",
+        "audio": "/audio/cupboard.mp3"
+      },
+      {
+        "id": "home_dining_room",
+        "angielski": "dining room",
+        "polski": "jadalnia",
+        "obrazek": "/images/words/dining_room.webp",
+        "audio": "/audio/dining_room.mp3"
+      },
+      {
+        "id": "home_door",
+        "angielski": "door",
+        "polski": "drzwi",
+        "obrazek": "/images/words/door.webp",
+        "audio": "/audio/door.mp3"
+      },
+      {
+        "id": "home_floor",
+        "angielski": "floor",
+        "polski": "podłoga",
+        "obrazek": "/images/words/floor.webp",
+        "audio": "/audio/floor.mp3"
+      },
+      {
+        "id": "home_fork",
+        "angielski": "fork",
+        "polski": "widelec",
+        "obrazek": "/images/words/fork.webp",
+        "audio": "/audio/fork.mp3"
+      },
+      {
+        "id": "home_garden",
+        "angielski": "garden",
+        "polski": "ogród",
+        "obrazek": "/images/words/garden.webp",
+        "audio": "/audio/garden.mp3"
+      },
+      {
+        "id": "home_glass",
+        "angielski": "glass",
+        "polski": "szklanka",
+        "obrazek": "/images/words/glass.webp",
+        "audio": "/audio/glass.mp3"
+      },
+      {
+        "id": "home_house",
+        "angielski": "house",
+        "polski": "dom",
+        "obrazek": "/images/words/house.webp",
+        "audio": "/audio/house.mp3"
+      },
+      {
+        "id": "home_kitchen",
+        "angielski": "kitchen",
+        "polski": "kuchnia",
+        "obrazek": "/images/words/kitchen.webp",
+        "audio": "/audio/kitchen.mp3"
+      },
+      {
+        "id": "home_knife",
+        "angielski": "knife",
+        "polski": "nóż",
+        "obrazek": "/images/words/knife.webp",
+        "audio": "/audio/knife.mp3"
+      },
+      {
+        "id": "home_lamp",
+        "angielski": "lamp",
+        "polski": "lampa",
+        "obrazek": "/images/words/lamp.webp",
+        "audio": "/audio/lamp.mp3"
+      },
+      {
+        "id": "home_living_room",
+        "angielski": "living room",
+        "polski": "salon",
+        "obrazek": "/images/words/living_room.webp",
+        "audio": "/audio/living_room.mp3"
+      },
+      {
+        "id": "home_mirror",
+        "angielski": "mirror",
+        "polski": "lustro",
+        "obrazek": "/images/words/mirror.webp",
+        "audio": "/audio/mirror.mp3"
+      },
+      {
+        "id": "home_mug",
+        "angielski": "mug",
+        "polski": "kubek",
+        "obrazek": "/images/words/mug.webp",
+        "audio": "/audio/mug.mp3"
+      },
+      {
+        "id": "home_painting",
+        "angielski": "painting",
+        "polski": "obraz",
+        "obrazek": "/images/words/painting.webp",
+        "audio": "/audio/painting.mp3"
+      },
+      {
+        "id": "home_picture",
+        "angielski": "picture",
+        "polski": "zdjęcie",
+        "obrazek": "/images/words/picture.webp",
+        "audio": "/audio/picture.mp3"
+      },
+      {
+        "id": "home_plate",
+        "angielski": "plate",
+        "polski": "talerz",
+        "obrazek": "/images/words/plate.webp",
+        "audio": "/audio/plate.mp3"
+      },
+      {
+        "id": "home_radio",
+        "angielski": "radio",
+        "polski": "radio",
+        "obrazek": "/images/words/radio.webp",
+        "audio": "/audio/radio.mp3"
+      },
+      {
+        "id": "home_room",
+        "angielski": "room",
+        "polski": "pokój",
+        "obrazek": "/images/words/room.webp",
+        "audio": "/audio/room.mp3"
+      },
+      {
+        "id": "home_rug",
+        "angielski": "rug",
+        "polski": "dywan",
+        "obrazek": "/images/words/rug.webp",
+        "audio": "/audio/rug.mp3"
+      },
+      {
+        "id": "home_sleep",
+        "angielski": "sleep",
+        "polski": "spać",
+        "obrazek": "/images/words/sleep.webp",
+        "audio": "/audio/sleep.mp3"
+      },
+      {
+        "id": "home_sofa",
+        "angielski": "sofa",
+        "polski": "sofa",
+        "obrazek": "/images/words/sofa.webp",
+        "audio": "/audio/sofa.mp3"
+      },
+      {
+        "id": "home_spoon",
+        "angielski": "spoon",
+        "polski": "łyżka",
+        "obrazek": "/images/words/spoon.webp",
+        "audio": "/audio/spoon.mp3"
+      },
+      {
+        "id": "home_stairs",
+        "angielski": "stairs",
+        "polski": "schody",
+        "obrazek": "/images/words/stairs.webp",
+        "audio": "/audio/stairs.mp3"
+      },
+      {
+        "id": "home_table",
+        "angielski": "table",
+        "polski": "stół",
+        "obrazek": "/images/words/table.webp",
+        "audio": "/audio/table.mp3"
+      },
+      {
+        "id": "home_tv",
+        "angielski": "tv",
+        "polski": "telewizor",
+        "obrazek": "/images/words/tv.webp",
+        "audio": "/audio/tv.mp3"
+      },
+      {
+        "id": "home_wall",
+        "angielski": "wall",
+        "polski": "ściana",
+        "obrazek": "/images/words/wall.webp",
+        "audio": "/audio/wall.mp3"
+      },
+      {
+        "id": "home_window",
+        "angielski": "window",
+        "polski": "okno",
+        "obrazek": "/images/words/window.webp",
+        "audio": "/audio/window.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "jedzenie-owoce-warzywa-po-angielsku",
+    "nazwa": "jedzenie",
+    "tytul": "Jedzenie, warzywa i owoce po angielsku dla dzieci",
+    "obrazek": "/images/categories/food.webp",
+    "naglowek": "Smaczne słówka! Owoce, warzywa, posiłki i produkty spożywcze po angielsku – ilustrowany przewodnik.",
+    "opis": "Mniam! Zapraszamy do najsmaczniejszej kategorii w naszym słowniku – \"Jedzenie\"! To tutaj Twoje dziecko wyruszy w apetyczną podróż, odkrywając angielskie nazwy jedzenia, soczystych owoców i chrupiących warzyw. Nasz interaktywny słownik obrazkowy sprawia, że nauka słówek o jedzeniu po angielsku staje się prawdziwą przyjemnością. Dzięki kolorowym ilustracjom i wyraźnym nagraniom wymowy, każde nowe słówko, czy to jabłko (apple), banan (banana), marchewka (carrot) czy chleb (bread), będzie łatwe do zapamiętania i poprawnego wypowiedzenia.\nW tej sekcji dzieci poznają nie tylko nazwy jedzenia po angielsku, ale także dowiedzą się, jak nazywają się poszczególne produkty spożywcze po angielsku oraz całe posiłki po angielsku, takie jak śniadanie (breakfast), obiad (dinner) czy kolacja (supper). To doskonały sposób na oswojenie najmłodszych z językiem angielskim w kontekście codziennych czynności i ulubionych smaków. Nasz słownik obrazkowy to idealne narzędzie do nauki jedzenia po angielsku dla dzieci, w tym przedszkolaków, łączące zabawę z efektywną edukacją.\nOdkrywanie słownictwa związanego z jedzeniem po angielsku to nie tylko nauka, ale także inspiracja do rozmów o zdrowym odżywianiu i różnorodności smaków. Zachęcamy do wspólnego przeglądania apetycznych obrazków i powtarzania angielskich słówek o jedzeniu. Zobaczcie, jak szybko Wasze dzieci zaczną rozpoznawać i nazywać ulubione owoce i warzywa po angielsku! To wspaniała podstawa do dalszej nauki języka i kulinarnych eksploracji. Smacznej nauki!",
+    "slowa": [
+      {
+        "id": "food_apple",
+        "angielski": "apple",
+        "polski": "jabłko",
+        "obrazek": "/images/words/apple.webp",
+        "audio": "/audio/apple.mp3"
+      },
+      {
+        "id": "food_banana",
+        "angielski": "banana",
+        "polski": "banan",
+        "obrazek": "/images/words/banana.webp",
+        "audio": "/audio/banana.mp3"
+      },
+      {
+        "id": "food_bread",
+        "angielski": "bread",
+        "polski": "chleb",
+        "obrazek": "/images/words/bread.webp",
+        "audio": "/audio/bread.mp3"
+      },
+      {
+        "id": "food_breakfast",
+        "angielski": "breakfast",
+        "polski": "śniadanie",
+        "obrazek": "/images/words/breakfast.webp",
+        "audio": "/audio/breakfast.mp3"
+      },
+      {
+        "id": "food_broccoli",
+        "angielski": "broccoli",
+        "polski": "brokuł",
+        "obrazek": "/images/words/broccoli.webp",
+        "audio": "/audio/broccoli.mp3"
+      },
+      {
+        "id": "food_burger",
+        "angielski": "burger",
+        "polski": "hamburger",
+        "obrazek": "/images/words/burger.webp",
+        "audio": "/audio/burger.mp3"
+      },
+      {
+        "id": "food_cake",
+        "angielski": "cake",
+        "polski": "ciasto",
+        "obrazek": "/images/words/cake.webp",
+        "audio": "/audio/cake.mp3"
+      },
+      {
+        "id": "food_candy",
+        "angielski": "candy",
+        "polski": "cukierek",
+        "obrazek": "/images/words/candy.webp",
+        "audio": "/audio/candy.mp3"
+      },
+      {
+        "id": "food_carrot",
+        "angielski": "carrot",
+        "polski": "marchewka",
+        "obrazek": "/images/words/carrot.webp",
+        "audio": "/audio/carrot.mp3"
+      },
+      {
+        "id": "food_chicken",
+        "angielski": "chicken",
+        "polski": "kurczak",
+        "obrazek": "/images/words/chicken.webp",
+        "audio": "/audio/chicken.mp3"
+      },
+      {
+        "id": "food_fries",
+        "angielski": "chips / fries",
+        "polski": "frytki",
+        "obrazek": "/images/words/chips.webp",
+        "audio": "/audio/chips.mp3"
+      },
+      {
+        "id": "food_chocolate",
+        "angielski": "chocolate",
+        "polski": "czekolada",
+        "obrazek": "/images/words/chocolate.webp",
+        "audio": "/audio/chocolate.mp3"
+      },
+      {
+        "id": "food_cookies",
+        "angielski": "cookies",
+        "polski": "ciastka",
+        "obrazek": "/images/words/cookies.webp",
+        "audio": "/audio/cookies.mp3"
+      },
+      {
+        "id": "food_dinner",
+        "angielski": "dinner",
+        "polski": "obiad/kolacja",
+        "obrazek": "/images/words/dinner.webp",
+        "audio": "/audio/dinner.mp3"
+      },
+      {
+        "id": "food_drink",
+        "angielski": "drink",
+        "polski": "napój",
+        "obrazek": "/images/words/drink.webp",
+        "audio": "/audio/drink.mp3"
+      },
+      {
+        "id": "food_egg",
+        "angielski": "egg",
+        "polski": "jajko",
+        "obrazek": "/images/words/egg.webp",
+        "audio": "/audio/egg.mp3"
+      },
+      {
+        "id": "food_fish",
+        "angielski": "fish",
+        "polski": "ryba",
+        "obrazek": "/images/words/fish.webp",
+        "audio": "/audio/fish.mp3"
+      },
+      {
+        "id": "food_food",
+        "angielski": "food",
+        "polski": "jedzenie",
+        "obrazek": "/images/words/food.webp",
+        "audio": "/audio/food.mp3"
+      },
+      {
+        "id": "food_fridge",
+        "angielski": "fridge",
+        "polski": "lodówka",
+        "obrazek": "/images/words/fridge.webp",
+        "audio": "/audio/fridge.mp3"
+      },
+      {
+        "id": "food_fruit",
+        "angielski": "fruit",
+        "polski": "owoc",
+        "obrazek": "/images/words/fruit.webp",
+        "audio": "/audio/fruit.mp3"
+      },
+      {
+        "id": "food_grapes",
+        "angielski": "grapes",
+        "polski": "winogrona",
+        "obrazek": "/images/words/grapes.webp",
+        "audio": "/audio/grapes.mp3"
+      },
+      {
+        "id": "food_ice_cream",
+        "angielski": "ice cream",
+        "polski": "lody",
+        "obrazek": "/images/words/ice_cream.webp",
+        "audio": "/audio/ice_cream.mp3"
+      },
+      {
+        "id": "food_juice",
+        "angielski": "juice",
+        "polski": "sok",
+        "obrazek": "/images/words/juice.webp",
+        "audio": "/audio/juice.mp3"
+      },
+      {
+        "id": "food_lemon",
+        "angielski": "lemon",
+        "polski": "cytryna",
+        "obrazek": "/images/words/lemon.webp",
+        "audio": "/audio/lemon.mp3"
+      },
+      {
+        "id": "food_lettuce",
+        "angielski": "lettuce",
+        "polski": "sałata",
+        "obrazek": "/images/words/lettuce.webp",
+        "audio": "/audio/lettuce.mp3"
+      },
+      {
+        "id": "food_lunch",
+        "angielski": "lunch",
+        "polski": "lunch",
+        "obrazek": "/images/words/lunch.webp",
+        "audio": "/audio/lunch.mp3"
+      },
+      {
+        "id": "food_meat",
+        "angielski": "meat",
+        "polski": "mięso",
+        "obrazek": "/images/words/meat.webp",
+        "audio": "/audio/meat.mp3"
+      },
+      {
+        "id": "food_milk",
+        "angielski": "milk",
+        "polski": "mleko",
+        "obrazek": "/images/words/milk.webp",
+        "audio": "/audio/milk.mp3"
+      },
+      {
+        "id": "food_onion",
+        "angielski": "onion",
+        "polski": "cebula",
+        "obrazek": "/images/words/onion.webp",
+        "audio": "/audio/onion.mp3"
+      },
+      {
+        "id": "food_orange",
+        "angielski": "orange",
+        "polski": "pomarańcza",
+        "obrazek": "/images/words/orange_food.webp",
+        "audio": "/audio/orange_food.mp3"
+      },
+      {
+        "id": "food_pear",
+        "angielski": "pear",
+        "polski": "gruszka",
+        "obrazek": "/images/words/pear.webp",
+        "audio": "/audio/pear.mp3"
+      },
+      {
+        "id": "food_potato",
+        "angielski": "potato",
+        "polski": "ziemniak",
+        "obrazek": "/images/words/potato.webp",
+        "audio": "/audio/potato.mp3"
+      },
+      {
+        "id": "food_pumpkin",
+        "angielski": "pumpkin",
+        "polski": "dynia",
+        "obrazek": "/images/words/pumpkin.webp",
+        "audio": "/audio/pumpkin.mp3"
+      },
+      {
+        "id": "food_rice",
+        "angielski": "rice",
+        "polski": "ryż",
+        "obrazek": "/images/words/rice.webp",
+        "audio": "/audio/rice.mp3"
+      },
+      {
+        "id": "food_sausage",
+        "angielski": "sausage",
+        "polski": "kiełbasa",
+        "obrazek": "/images/words/sausage.webp",
+        "audio": "/audio/sausage.mp3"
+      },
+      {
+        "id": "food_soup",
+        "angielski": "soup",
+        "polski": "zupa",
+        "obrazek": "/images/words/soup.webp",
+        "audio": "/audio/soup.mp3"
+      },
+      {
+        "id": "food_strawberry",
+        "angielski": "strawberry",
+        "polski": "truskawka",
+        "obrazek": "/images/words/strawberry.webp",
+        "audio": "/audio/strawberry.mp3"
+      },
+      {
+        "id": "food_tomato",
+        "angielski": "tomato",
+        "polski": "pomidor",
+        "obrazek": "/images/words/tomato.webp",
+        "audio": "/audio/tomato.mp3"
+      },
+      {
+        "id": "food_vegetable",
+        "angielski": "vegetable",
+        "polski": "warzywo",
+        "obrazek": "/images/words/vegetable.webp",
+        "audio": "/audio/vegetable.mp3"
+      },
+      {
+        "id": "food_water",
+        "angielski": "water",
+        "polski": "woda",
+        "obrazek": "/images/words/water.webp",
+        "audio": "/audio/water.mp3"
+      },
+      {
+        "id": "food_watermelon",
+        "angielski": "watermelon",
+        "polski": "arbuz",
+        "obrazek": "/images/words/watermelon.webp",
+        "audio": "/audio/watermelon.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "kolory-po-angielsku",
+    "nazwa": "kolory",
+    "tytul": "Kolory po angielsku dla dzieci",
+    "obrazek": "/images/categories/colors.webp",
+    "naglowek": "Jakie są kolory po angielsku? Poznaj podstawowe i dodatkowe barwy z naszym słownikiem obrazkowym.",
+    "opis": "Witajcie w tęczowej krainie kategorii \"Kolory\"! To tutaj rozpocznie się fascynująca przygoda Twojego dziecka ze światem barw w języku angielskim. Nasz interaktywny słownik obrazkowy sprawia, że nauka kolorów po angielsku dla dzieci staje się radosną zabawą, pełną odkryć. Dzięki żywym ilustracjom i wyraźnym nagraniom wymowy, maluchy z łatwością opanują kolory po angielsku, od podstawowych, takich jak czerwony (red), niebieski (blue) i żółty (yellow), po bardziej złożone odcienie.\nW tej sekcji odpowiemy na pytanie: \"Jakie są kolory po angielsku?\", prezentując szeroką paletę barw. Dzieci poznają angielskie nazwy kolorów, które widzą dookoła siebie każdego dnia – w przyrodzie, zabawkach czy ubraniach. To doskonała okazja, by rozwijać percepcję wzrokową i jednocześnie przyswajać słówka angielskie dotyczące kolorów. Nasz słownik obrazkowy został zaprojektowany tak, aby wspierać naukę kolorów po angielsku w sposób intuicyjny i angażujący, idealny dla przedszkolaków i dzieci w wieku wczesnoszkolnym.\nZachęcamy do wspólnego odkrywania, jak wesoła może być nauka angielskiego dla dzieci poprzez kolory. Odkryjcie razem zielony (green), pomarańczowy (orange), fioletowy (purple) i wiele innych! To nie tylko nauka słówek, ale także świetny sposób na stymulowanie kreatywności i ciekawości świata. Zacznijcie kolorową przygodę już dziś i obserwujcie, jak Wasze dziecko z entuzjazmem opanowuje kolory w języku angielskim!",
+    "slowa": [
+      {
+        "id": "colours_colours",
+        "angielski": "colours",
+        "polski": "kolory",
+        "obrazek": "/images/words/colours.webp",
+        "audio": "/audio/colours.mp3"
+      },
+      {
+        "id": "colours_black",
+        "angielski": "black",
+        "polski": "czarny",
+        "obrazek": "/images/words/black.webp",
+        "audio": "/audio/black.mp3"
+      },
+      {
+        "id": "colours_blue",
+        "angielski": "blue",
+        "polski": "niebieski",
+        "obrazek": "/images/words/blue.webp",
+        "audio": "/audio/blue.mp3"
+      },
+      {
+        "id": "colours_brown",
+        "angielski": "brown",
+        "polski": "brązowy",
+        "obrazek": "/images/words/brown.webp",
+        "audio": "/audio/brown.mp3"
+      },
+      {
+        "id": "colours_dark_blue",
+        "angielski": "dark blue",
+        "polski": "ciemnoniebieski",
+        "obrazek": "/images/words/dark-blue.webp",
+        "audio": "/audio/dark-blue.mp3"
+      },
+      {
+        "id": "colours_gold",
+        "angielski": "gold",
+        "polski": "złoty",
+        "obrazek": "/images/words/gold.webp",
+        "audio": "/audio/gold.mp3"
+      },
+      {
+        "id": "colours_green",
+        "angielski": "green",
+        "polski": "zielony",
+        "obrazek": "/images/words/green.webp",
+        "audio": "/audio/green.mp3"
+      },
+      {
+        "id": "colours_grey",
+        "angielski": "grey",
+        "polski": "szary",
+        "obrazek": "/images/words/grey.webp",
+        "audio": "/audio/grey.mp3"
+      },
+      {
+        "id": "colours_orange",
+        "angielski": "orange",
+        "polski": "pomarańczowy",
+        "obrazek": "/images/words/orange.webp",
+        "audio": "/audio/orange.mp3"
+      },
+      {
+        "id": "colours_pink",
+        "angielski": "pink",
+        "polski": "różowy",
+        "obrazek": "/images/words/pink.webp",
+        "audio": "/audio/pink.mp3"
+      },
+      {
+        "id": "colours_purple",
+        "angielski": "purple",
+        "polski": "fioletowy",
+        "obrazek": "/images/words/purple.webp",
+        "audio": "/audio/purple.mp3"
+      },
+      {
+        "id": "colours_red",
+        "angielski": "red",
+        "polski": "czerwony",
+        "obrazek": "/images/words/red.webp",
+        "audio": "/audio/red.mp3"
+      },
+      {
+        "id": "colours_silver",
+        "angielski": "silver",
+        "polski": "srebrny",
+        "obrazek": "/images/words/silver.webp",
+        "audio": "/audio/silver.mp3"
+      },
+      {
+        "id": "colours_white",
+        "angielski": "white",
+        "polski": "biały",
+        "obrazek": "/images/words/white.webp",
+        "audio": "/audio/white.mp3"
+      },
+      {
+        "id": "colours_yellow",
+        "angielski": "yellow",
+        "polski": "żółty",
+        "obrazek": "/images/words/yellow.webp",
+        "audio": "/audio/yellow.mp3"
+      },
+      {
+        "id": "colours_colourful",
+        "angielski": "colourful",
+        "polski": "kolorowy",
+        "obrazek": "/images/words/colourful.webp",
+        "audio": "/audio/colourful.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "las-po-angielsku",
+    "nazwa": "las",
+    "tytul": "Las po angielsku dla dzieci",
+    "obrazek": "/images/categories/forest.webp",
+    "naglowek": "Co kryje las? Poznaj angielskie nazwy drzew, roślin i elementów leśnego krajobrazu.",
+    "opis": "Witajcie w magicznej kategorii \"Las\", gdzie mali odkrywcy mogą zgłębić tajemnice leśnego świata w języku angielskim! Nasz interaktywny słownik obrazkowy zaprasza do fascynującej przygody, podczas której nauka słówek o lesie po angielsku stanie się wesołą zabawą. Dzięki barwnym ilustracjom i wyraźnym nagraniom wymowy, dzieci z łatwością przyswoją angielskie nazwy drzew, roślin i wszystkiego, co można spotkać podczas leśnej wędrówki.\nW tej zielonej krainie odpowiemy na pytanie: \"Co kryje las?\". Odkryjemy razem, jak po angielsku nazywa się dąb (oak), sosna (pine), czy brzoza (birch). Dzieci poznają również angielskie słówka określające leśne rośliny, takie jak paproć (fern) czy mech (moss), a także inne elementy leśnego krajobrazu, na przykład ścieżka (path) czy strumyk (stream). To doskonała okazja, by rozbudzić ciekawość przyrodniczą i jednocześnie oswoić się z podstawowymi słówkami angielskimi dotyczącymi lasu. Nasz słownik obrazkowy las jest idealnie dostosowany do potrzeb przedszkolaków i dzieci w wieku wczesnoszkolnym.\nZachęcamy do wspólnego eksplorowania i poznawania lasu po angielsku dla dzieci. To nie tylko nauka języka, ale także wspaniały sposób na rozwijanie wyobraźni i miłości do natury. Czy jesteście gotowi, by usłyszeć, jak szumi las... po angielsku? Rozpocznijcie leśną przygodę z Mówiś już dziś i zobaczcie, jak Wasze pociechy z entuzjazmem będą odkrywać słówka angielskie – las i jego sekrety!",
+    "slowa": [
+      {
+        "id": "forest_acorn",
+        "angielski": "acorn",
+        "polski": "żołądź",
+        "obrazek": "/images/words/acorn.webp",
+        "audio": "/audio/acorn.mp3"
+      },
+      {
+        "id": "forest_bark",
+        "angielski": "bark",
+        "polski": "kora",
+        "obrazek": "/images/words/bark.webp",
+        "audio": "/audio/bark.mp3"
+      },
+      {
+        "id": "forest_berry",
+        "angielski": "berry",
+        "polski": "jagoda",
+        "obrazek": "/images/words/berry.webp",
+        "audio": "/audio/berry.mp3"
+      },
+      {
+        "id": "forest_birch",
+        "angielski": "birch",
+        "polski": "brzoza",
+        "obrazek": "/images/words/birch.webp",
+        "audio": "/audio/birch.mp3"
+      },
+      {
+        "id": "forest_branch",
+        "angielski": "branch",
+        "polski": "gałąź",
+        "obrazek": "/images/words/branch.webp",
+        "audio": "/audio/branch.mp3"
+      },
+      {
+        "id": "forest_bush",
+        "angielski": "bush",
+        "polski": "krzak",
+        "obrazek": "/images/words/bush.webp",
+        "audio": "/audio/bush.mp3"
+      },
+      {
+        "id": "forest_cave",
+        "angielski": "cave",
+        "polski": "jaskinia",
+        "obrazek": "/images/words/cave.webp",
+        "audio": "/audio/cave.mp3"
+      },
+      {
+        "id": "forest_clearing",
+        "angielski": "clearing",
+        "polski": "polana",
+        "obrazek": "/images/words/clearing.webp",
+        "audio": "/audio/clearing.mp3"
+      },
+      {
+        "id": "forest_fern",
+        "angielski": "fern",
+        "polski": "paproć",
+        "obrazek": "/images/words/fern.webp",
+        "audio": "/audio/fern.mp3"
+      },
+      {
+        "id": "forest_forest",
+        "angielski": "forest",
+        "polski": "las",
+        "obrazek": "/images/words/forest.webp",
+        "audio": "/audio/forest.mp3"
+      },
+      {
+        "id": "forest_grass",
+        "angielski": "grass",
+        "polski": "trawa",
+        "obrazek": "/images/words/grass.webp",
+        "audio": "/audio/grass.mp3"
+      },
+      {
+        "id": "forest_leaf",
+        "angielski": "leaf",
+        "polski": "liść",
+        "obrazek": "/images/words/leaf.webp",
+        "audio": "/audio/leaf.mp3"
+      },
+      {
+        "id": "forest_log",
+        "angielski": "log",
+        "polski": "kłoda",
+        "obrazek": "/images/words/log.webp",
+        "audio": "/audio/log.mp3"
+      },
+      {
+        "id": "forest_moss",
+        "angielski": "moss",
+        "polski": "mech",
+        "obrazek": "/images/words/moss.webp",
+        "audio": "/audio/moss.mp3"
+      },
+      {
+        "id": "forest_mushroom",
+        "angielski": "mushroom",
+        "polski": "grzyb",
+        "obrazek": "/images/words/mushroom.webp",
+        "audio": "/audio/mushroom.mp3"
+      },
+      {
+        "id": "forest_nest",
+        "angielski": "nest",
+        "polski": "gniazdo",
+        "obrazek": "/images/words/nest.webp",
+        "audio": "/audio/nest.mp3"
+      },
+      {
+        "id": "forest_oak",
+        "angielski": "oak",
+        "polski": "dąb",
+        "obrazek": "/images/words/oak.webp",
+        "audio": "/audio/oak.mp3"
+      },
+      {
+        "id": "forest_path",
+        "angielski": "path",
+        "polski": "ścieżka",
+        "obrazek": "/images/words/path.webp",
+        "audio": "/audio/path.mp3"
+      },
+      {
+        "id": "forest_pine",
+        "angielski": "pine",
+        "polski": "sosna",
+        "obrazek": "/images/words/pine.webp",
+        "audio": "/audio/pine.mp3"
+      },
+      {
+        "id": "forest_roots",
+        "angielski": "roots",
+        "polski": "korzenie",
+        "obrazek": "/images/words/roots.webp",
+        "audio": "/audio/roots.mp3"
+      },
+      {
+        "id": "forest_shadow",
+        "angielski": "shadow",
+        "polski": "cień",
+        "obrazek": "/images/words/shadow.webp",
+        "audio": "/audio/shadow.mp3"
+      },
+      {
+        "id": "forest_spiders_web",
+        "angielski": "spider's web",
+        "polski": "pajęczyna",
+        "obrazek": "/images/words/web.webp",
+        "audio": "/audio/web.mp3"
+      },
+      {
+        "id": "forest_stone",
+        "angielski": "stone",
+        "polski": "kamień",
+        "obrazek": "/images/words/stone.webp",
+        "audio": "/audio/stone.mp3"
+      },
+      {
+        "id": "forest_stream",
+        "angielski": "stream",
+        "polski": "strumień",
+        "obrazek": "/images/words/stream.webp",
+        "audio": "/audio/stream.mp3"
+      },
+      {
+        "id": "forest_sunlight",
+        "angielski": "sunlight",
+        "polski": "światło słoneczne",
+        "obrazek": "/images/words/sunlight.webp",
+        "audio": "/audio/sunlight.mp3"
+      },
+      {
+        "id": "forest_tree",
+        "angielski": "tree",
+        "polski": "drzewo",
+        "obrazek": "/images/words/tree.webp",
+        "audio": "/audio/tree.mp3"
+      },
+      {
+        "id": "forest_trunk",
+        "angielski": "trunk",
+        "polski": "pień",
+        "obrazek": "/images/words/trunk.webp",
+        "audio": "/audio/trunk.mp3"
+      },
+      {
+        "id": "forest_woods",
+        "angielski": "woods",
+        "polski": "lasek, zagajnik",
+        "obrazek": "/images/words/woods.webp",
+        "audio": "/audio/woods.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "ludzie-zawody-po-angielsku",
+    "nazwa": "ludzie i zawody",
+    "tytul": "Ludzie i zawody po angielsku dla dzieci",
+    "obrazek": "/images/categories/people.webp",
+    "naglowek": "Kim oni są? Poznaj angielskie nazwy osób oraz popularne zawody i profesje.",
+    "opis": "Zapraszamy do fascynującego świata ludzi i ich profesji w kategorii \"Ludzie i zawody\"! To tutaj Twoje dziecko dowie się, kim są ludzie po angielsku, których spotykamy na co dzień, oraz jakie wykonują popularne zawody. Nasz interaktywny słownik obrazkowy został stworzony, aby nauka zawodów po angielsku była dla dzieci inspirującą i ciekawą podróżą. Dzięki barwnym ilustracjom przedstawiającym różne postacie i ich profesje, a także wyraźnym nagraniom wymowy, maluchy z łatwością przyswoją angielskie nazwy osób i zawodów.\nW tej sekcji odpowiemy na pytanie \"Kim oni są?\". Dzieci poznają nazwy zawodów po angielsku dla dzieci, takie jak lekarz (doctor), nauczyciel (teacher), strażak (firefighter) czy policjant (police officer). Odkryjemy wspólnie, czym zajmują się różne osoby po angielsku, ucząc się jednocześnie słówek angielskich o ludziach i ich rolach w społeczeństwie. Nasz słownik obrazkowy ludzie i zawody to doskonałe narzędzie dla przedszkolaków i dzieci w wieku szkolnym, wspierające ich rozwój językowy i poszerzające wiedzę o świecie.\nPoznawanie zawodów po angielsku dla dzieci to nie tylko nauka słówek, ale także okazja do rozmów o tym, kim chcieliby zostać w przyszłości. Zachęcamy do wspólnego odkrywania różnorodności profesji i rozmawiania o tym, jak ważna jest praca każdej osoby. Zacznijcie przygodę z Mówiś już dziś i zobaczcie, jak Wasze pociechy z entuzjazmem będą opowiadać o ludziach i zawodach po angielsku! To świetna baza do dalszej nauki i budowania szacunku dla różnych profesji.",
+    "slowa": [
+      {
+        "id": "people_artist",
+        "angielski": "artist",
+        "polski": "artysta",
+        "obrazek": "/images/words/artist.webp",
+        "audio": "/audio/artist.mp3"
+      },
+      {
+        "id": "people_astronaut",
+        "angielski": "astronaut",
+        "polski": "astronauta",
+        "obrazek": "/images/words/astronaut.webp",
+        "audio": "/audio/astronaut.mp3"
+      },
+      {
+        "id": "people_baby",
+        "angielski": "baby",
+        "polski": "dziecko",
+        "obrazek": "/images/words/baby.webp",
+        "audio": "/audio/baby.mp3"
+      },
+      {
+        "id": "people_baker",
+        "angielski": "baker",
+        "polski": "piekarz",
+        "obrazek": "/images/words/baker.webp",
+        "audio": "/audio/baker.mp3"
+      },
+      {
+        "id": "people_boy",
+        "angielski": "boy",
+        "polski": "chłopiec",
+        "obrazek": "/images/words/boy.webp",
+        "audio": "/audio/boy.mp3"
+      },
+      {
+        "id": "people_builder",
+        "angielski": "builder",
+        "polski": "budowniczy",
+        "obrazek": "/images/words/builder.webp",
+        "audio": "/audio/builder.mp3"
+      },
+      {
+        "id": "people_bus_driver",
+        "angielski": "bus driver",
+        "polski": "kierowca autobusu",
+        "obrazek": "/images/words/bus-driver.webp",
+        "audio": "/audio/bus-driver.mp3"
+      },
+      {
+        "id": "people_chef",
+        "angielski": "chef",
+        "polski": "kucharz",
+        "obrazek": "/images/words/chef.webp",
+        "audio": "/audio/chef.mp3"
+      },
+      {
+        "id": "people_dentist",
+        "angielski": "dentist",
+        "polski": "dentysta",
+        "obrazek": "/images/words/dentist.webp",
+        "audio": "/audio/dentist.mp3"
+      },
+      {
+        "id": "people_doctor",
+        "angielski": "doctor",
+        "polski": "lekarz",
+        "obrazek": "/images/words/doctor.webp",
+        "audio": "/audio/doctor.mp3"
+      },
+      {
+        "id": "people_farmer",
+        "angielski": "farmer",
+        "polski": "rolnik",
+        "obrazek": "/images/words/farmer.webp",
+        "audio": "/audio/farmer.mp3"
+      },
+      {
+        "id": "people_firefighter",
+        "angielski": "firefighter",
+        "polski": "strażak",
+        "obrazek": "/images/words/firefighter.webp",
+        "audio": "/audio/firefighter.mp3"
+      },
+      {
+        "id": "people_football_player",
+        "angielski": "football player",
+        "polski": "piłkarz",
+        "obrazek": "/images/words/football-player.webp",
+        "audio": "/audio/football-player.mp3"
+      },
+      {
+        "id": "people_friend",
+        "angielski": "friend",
+        "polski": "przyjaciel",
+        "obrazek": "/images/words/friend.webp",
+        "audio": "/audio/friend.mp3"
+      },
+      {
+        "id": "people_gardener",
+        "angielski": "gardener",
+        "polski": "ogrodnik",
+        "obrazek": "/images/words/gardener.webp",
+        "audio": "/audio/gardener.mp3"
+      },
+      {
+        "id": "people_girl",
+        "angielski": "girl",
+        "polski": "dziewczynka",
+        "obrazek": "/images/words/girl.webp",
+        "audio": "/audio/girl.mp3"
+      },
+      {
+        "id": "people_hairdresser",
+        "angielski": "hairdresser",
+        "polski": "fryzjer",
+        "obrazek": "/images/words/hairdresser.webp",
+        "audio": "/audio/hairdresser.mp3"
+      },
+      {
+        "id": "people_kids",
+        "angielski": "kids",
+        "polski": "dzieci",
+        "obrazek": "/images/words/kids.webp",
+        "audio": "/audio/kids.mp3"
+      },
+      {
+        "id": "people_man",
+        "angielski": "man",
+        "polski": "mężczyzna",
+        "obrazek": "/images/words/man.webp",
+        "audio": "/audio/man.mp3"
+      },
+      {
+        "id": "people_musician",
+        "angielski": "musician",
+        "polski": "muzyk",
+        "obrazek": "/images/words/musician.webp",
+        "audio": "/audio/musician.mp3"
+      },
+      {
+        "id": "people_nurse",
+        "angielski": "nurse",
+        "polski": "pielęgniarka",
+        "obrazek": "/images/words/nurse.webp",
+        "audio": "/audio/nurse.mp3"
+      },
+      {
+        "id": "people_pilot",
+        "angielski": "pilot",
+        "polski": "pilot",
+        "obrazek": "/images/words/pilot.webp",
+        "audio": "/audio/pilot.mp3"
+      },
+      {
+        "id": "people_police_officer",
+        "angielski": "police officer",
+        "polski": "policjant",
+        "obrazek": "/images/words/police-officer.webp",
+        "audio": "/audio/police-officer.mp3"
+      },
+      {
+        "id": "people_postman",
+        "angielski": "postman",
+        "polski": "listonosz",
+        "obrazek": "/images/words/postman.webp",
+        "audio": "/audio/postman.mp3"
+      },
+      {
+        "id": "people_shop_assistant",
+        "angielski": "shop assistant",
+        "polski": "asystent sklepu",
+        "obrazek": "/images/words/shop-assistant.webp",
+        "audio": "/audio/shop-assistant.mp3"
+      },
+      {
+        "id": "people_teacher",
+        "angielski": "teacher",
+        "polski": "nauczyciel",
+        "obrazek": "/images/words/teacher.webp",
+        "audio": "/audio/teacher.mp3"
+      },
+      {
+        "id": "people_vet",
+        "angielski": "vet",
+        "polski": "weterynarz",
+        "obrazek": "/images/words/vet.webp",
+        "audio": "/audio/vet.mp3"
+      },
+      {
+        "id": "people_waitress",
+        "angielski": "waitress",
+        "polski": "kelnerka",
+        "obrazek": "/images/words/waitress.webp",
+        "audio": "/audio/waitress.mp3"
+      },
+      {
+        "id": "people_woman",
+        "angielski": "woman",
+        "polski": "kobieta",
+        "obrazek": "/images/words/woman.webp",
+        "audio": "/audio/woman.mp3"
+      },
+      {
+        "id": "people_zoo_keeper",
+        "angielski": "zoo keeper",
+        "polski": "opiekun zoo",
+        "obrazek": "/images/words/zookeeper.webp",
+        "audio": "/audio/zookeeper.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "miasto-miejsca-po-angielsku",
+    "nazwa": "miasto i miejsca",
+    "tytul": "Miasto i miejsca po angielsku dla dzieci",
+    "obrazek": "/images/categories/city.webp",
+    "naglowek": "Odkryj angielskie słówka związane z miastem, budynkami i popularnymi miejscami – nauka przez obrazki.",
+    "opis": "Witaj w tętniącej życiem kategorii \"Miasto i miejsca\"! To tutaj Twoje dziecko rozpocznie fascynującą podróż po ulicach, budynkach i zakątkach, które tworzą nasze otoczenie – wszystko to w języku angielskim. Dzięki naszemu interaktywnemu słownikowi obrazkowemu, nauka słówek związanych z miastem po angielsku staje się wesołą przygodą. Przygotowaliśmy barwne ilustracje i przyjazne nagrania wymowy, aby każde nowe słówko było łatwe do zapamiętania i brzmiało naturalnie.\nW tej sekcji maluchy poznają angielskie nazwy miejsc w mieście, od biblioteki (library) i placu zabaw (playground), po sklep (shop) czy szpital (hospital). Odkryjemy wspólnie, jak po angielsku nazywają się różne budynki, które mijamy każdego dnia, oraz popularne miejsca, które warto odwiedzić. To doskonały sposób na rozbudzenie ciekawości świata i oswojenie dziecka z językiem angielskim w kontekście, który jest mu bliski i zrozumiały. Nauka przez zabawę to klucz do sukcesu!\nNasze słówka angielskie dotyczące miasta pomogą nie tylko w codziennych rozmowach, ale także przyszłych podróżach czy międzynarodowych przyjaźni. Czy to park (park), zoo (zoo), czy muzeum (museum) – każde miejsce kryje nowe, ekscytujące słowa do odkrycia. Zachęcamy do wspólnej zabawy i odkrywania, jak wiele radości może dać nauka angielskiego dla dzieci przez obrazki. Zacznijcie już dziś i zobaczcie, jak szybko Wasze pociechy zaczną rozpoznawać i nazywać miejsca w mieście po angielsku! To świetna baza do dalszej edukacji językowej i budowania pewności siebie w posługiwaniu się nowym językiem.",
+    "slowa": [
+      {
+        "id": "city_ambulance",
+        "angielski": "ambulance",
+        "polski": "karetka",
+        "obrazek": "/images/words/ambulance.webp",
+        "audio": "/audio/ambulance.mp3"
+      },
+      {
+        "id": "city_bakery",
+        "angielski": "bakery",
+        "polski": "piekarnia",
+        "obrazek": "/images/words/bakery.webp",
+        "audio": "/audio/bakery.mp3"
+      },
+      {
+        "id": "city_bank",
+        "angielski": "bank",
+        "polski": "bank",
+        "obrazek": "/images/words/bank.webp",
+        "audio": "/audio/bank.mp3"
+      },
+      {
+        "id": "city_building",
+        "angielski": "building",
+        "polski": "budynek",
+        "obrazek": "/images/words/building.webp",
+        "audio": "/audio/building.mp3"
+      },
+      {
+        "id": "city_cafe",
+        "angielski": "café",
+        "polski": "kawiarnia",
+        "obrazek": "/images/words/cafe.webp",
+        "audio": "/audio/cafe.mp3"
+      },
+      {
+        "id": "city_car_park",
+        "angielski": "car park",
+        "polski": "parking",
+        "obrazek": "/images/words/car-park.webp",
+        "audio": "/audio/car-park.mp3"
+      },
+      {
+        "id": "city_cinema",
+        "angielski": "cinema",
+        "polski": "kino",
+        "obrazek": "/images/words/cinema.webp",
+        "audio": "/audio/cinema.mp3"
+      },
+      {
+        "id": "city_city",
+        "angielski": "city",
+        "polski": "miasto",
+        "obrazek": "/images/words/city.webp",
+        "audio": "/audio/city.mp3"
+      },
+      {
+        "id": "city_fire_station",
+        "angielski": "fire station",
+        "polski": "straż pożarna",
+        "obrazek": "/images/words/fire_station.webp",
+        "audio": "/audio/fire_station.mp3"
+      },
+      {
+        "id": "city_flat",
+        "angielski": "flat",
+        "polski": "mieszkanie",
+        "obrazek": "/images/words/flat.webp",
+        "audio": "/audio/flat.mp3"
+      },
+      {
+        "id": "city_fountain",
+        "angielski": "fountain",
+        "polski": "fontanna",
+        "obrazek": "/images/words/fountain.webp",
+        "audio": "/audio/fountain.mp3"
+      },
+      {
+        "id": "city_hospital",
+        "angielski": "hospital",
+        "polski": "szpital",
+        "obrazek": "/images/words/hospital.webp",
+        "audio": "/audio/hospital.mp3"
+      },
+      {
+        "id": "city_library",
+        "angielski": "library",
+        "polski": "biblioteka",
+        "obrazek": "/images/words/library.webp",
+        "audio": "/audio/library.mp3"
+      },
+      {
+        "id": "city_lift",
+        "angielski": "lift",
+        "polski": "winda",
+        "obrazek": "/images/words/lift.webp",
+        "audio": "/audio/lift.mp3"
+      },
+      {
+        "id": "city_market",
+        "angielski": "market",
+        "polski": "targ",
+        "obrazek": "/images/words/market.webp",
+        "audio": "/audio/market.mp3"
+      },
+      {
+        "id": "city_museum",
+        "angielski": "museum",
+        "polski": "muzeum",
+        "obrazek": "/images/words/museum.webp",
+        "audio": "/audio/museum.mp3"
+      },
+      {
+        "id": "city_park",
+        "angielski": "park",
+        "polski": "park",
+        "obrazek": "/images/words/park.webp",
+        "audio": "/audio/park.mp3"
+      },
+      {
+        "id": "city_pavement",
+        "angielski": "pavement",
+        "polski": "chodnik",
+        "obrazek": "/images/words/pavement.webp",
+        "audio": "/audio/pavement.mp3"
+      },
+      {
+        "id": "city_playground",
+        "angielski": "playground",
+        "polski": "plac zabaw",
+        "obrazek": "/images/words/playground.webp",
+        "audio": "/audio/playground.mp3"
+      },
+      {
+        "id": "city_police_station",
+        "angielski": "police station",
+        "polski": "posterunek policji",
+        "obrazek": "/images/words/police_station.webp",
+        "audio": "/audio/police_station.mp3"
+      },
+      {
+        "id": "city_post_office",
+        "angielski": "post office",
+        "polski": "poczta",
+        "obrazek": "/images/words/post_office.webp",
+        "audio": "/audio/post_office.mp3"
+      },
+      {
+        "id": "city_restaurant",
+        "angielski": "restaurant",
+        "polski": "restauracja",
+        "obrazek": "/images/words/restaurant.webp",
+        "audio": "/audio/restaurant.mp3"
+      },
+      {
+        "id": "city_road",
+        "angielski": "road",
+        "polski": "droga",
+        "obrazek": "/images/words/road.webp",
+        "audio": "/audio/road.mp3"
+      },
+      {
+        "id": "city_school",
+        "angielski": "school",
+        "polski": "szkoła",
+        "obrazek": "/images/words/school.webp",
+        "audio": "/audio/school.mp3"
+      },
+      {
+        "id": "city_shop",
+        "angielski": "shop",
+        "polski": "sklep",
+        "obrazek": "/images/words/shop.webp",
+        "audio": "/audio/shop.mp3"
+      },
+      {
+        "id": "city_shopping_center",
+        "angielski": "shopping center",
+        "polski": "centrum handlowe",
+        "obrazek": "/images/words/shopping-center.webp",
+        "audio": "/audio/shopping-center.mp3"
+      },
+      {
+        "id": "city_stadium",
+        "angielski": "stadium",
+        "polski": "stadion",
+        "obrazek": "/images/words/stadium.webp",
+        "audio": "/audio/stadium.mp3"
+      },
+      {
+        "id": "city_street",
+        "angielski": "street",
+        "polski": "ulica",
+        "obrazek": "/images/words/street.webp",
+        "audio": "/audio/street.mp3"
+      },
+      {
+        "id": "city_square",
+        "angielski": "square",
+        "polski": "plac",
+        "obrazek": "/images/words/square.webp",
+        "audio": "/audio/square.mp3"
+      },
+      {
+        "id": "city_theatre",
+        "angielski": "theatre",
+        "polski": "teatr",
+        "obrazek": "/images/words/theatre.webp",
+        "audio": "/audio/theatre.mp3"
+      },
+      {
+        "id": "city_tower",
+        "angielski": "tower",
+        "polski": "wieża",
+        "obrazek": "/images/words/tower.webp",
+        "audio": "/audio/tower.mp3"
+      },
+      {
+        "id": "city_traffic_lights",
+        "angielski": "traffic lights",
+        "polski": "sygnalizacja świetlna",
+        "obrazek": "/images/words/traffic_lights.webp",
+        "audio": "/audio/traffic_lights.mp3"
+      },
+      {
+        "id": "city_zebra_crossing",
+        "angielski": "zebra crossing",
+        "polski": "przejście dla pieszych",
+        "obrazek": "/images/words/zebra-crossing.webp",
+        "audio": "/audio/zebra-crossing.mp3"
+      },
+      {
+        "id": "city_zoo",
+        "angielski": "zoo",
+        "polski": "zoo",
+        "obrazek": "/images/words/zoo.webp",
+        "audio": "/audio/zoo.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "podroze-transport-pojazdy-po-angielsku",
+    "nazwa": "podróże i transport",
+    "tytul": "Podróże i transport po angielsku dla dzieci",
+    "obrazek": "/images/categories/travel.webp",
+    "naglowek": "W drogę! Angielskie słówka na środki transportu, miejsca i wszystko, co potrzebne w podróży.",
+    "opis": "Zapinamy pasy i ruszamy w niezwykłą podróż w kategorii \"Podróże i transport\"! To tutaj Twoje dziecko odkryje fascynujący świat przemieszczania się i zwiedzania, ucząc się jednocześnie angielskich słówek związanych z podróżami i transportem. Nasz interaktywny słownik obrazkowy sprawia, że nauka o transporcie po angielsku staje się ekscytującą przygodą dla każdego małego podróżnika. Dzięki barwnym ilustracjom przedstawiającym różne pojazdy i miejsca oraz wyraźnym nagraniom wymowy, dzieci z łatwością przyswoją nowe słówka angielskie – transport i podróże.\nW tej sekcji odkryjemy, jak nazywają się różne środki transportu po angielsku dla dzieci – od samochodu (car) i autobusu (bus), przez pociąg (train) i samolot (plane), aż po rower (bicycle) czy statek (ship). Dzieci poznają także angielskie nazwy miejsc związanych z podróżowaniem, takich jak lotnisko (airport), dworzec kolejowy (train station) czy plaża (beach). Pokażemy również, co zabrać w podróż po angielsku, prezentując słownictwo dotyczące bagażu. Nasz słownik to idealne narzędzie do nauki podróży po angielsku dla przedszkolaka i starszych dzieci.\nOpanowanie słownictwa związanego z podróżami i transportem po angielsku otwiera przed dziećmi drzwi do świata i ułatwia komunikację podczas prawdziwych wypraw. Zachęcamy do wspólnego planowania wymarzonych podróży i odkrywania, jak wiele radości może dać rozmowa o nich w języku angielskim. Zacznijcie przygodę z Mówiś już dziś i zobaczcie, jak Wasze pociechy z entuzjazmem będą poznawać podstawowe słówka angielskie o podróżach!",
+    "slowa": [
+      {
+        "id": "transport_airport",
+        "angielski": "airport",
+        "polski": "lotnisko",
+        "obrazek": "/images/words/airport.webp",
+        "audio": "/audio/airport.mp3"
+      },
+      {
+        "id": "transport_beach",
+        "angielski": "beach",
+        "polski": "plaża",
+        "obrazek": "/images/words/beach.webp",
+        "audio": "/audio/beach.mp3"
+      },
+      {
+        "id": "transport_bike",
+        "angielski": "bike",
+        "polski": "rower",
+        "obrazek": "/images/words/bike.webp",
+        "audio": "/audio/bike.mp3"
+      },
+      {
+        "id": "transport_boat",
+        "angielski": "boat",
+        "polski": "statek",
+        "obrazek": "/images/words/boat.webp",
+        "audio": "/audio/boat.mp3"
+      },
+      {
+        "id": "transport_bus",
+        "angielski": "bus",
+        "polski": "autobus",
+        "obrazek": "/images/words/bus.webp",
+        "audio": "/audio/bus.mp3"
+      },
+      {
+        "id": "transport_bus_stop",
+        "angielski": "bus stop",
+        "polski": "przystanek autobusowy",
+        "obrazek": "/images/words/bus_stop.webp",
+        "audio": "/audio/bus_stop.mp3"
+      },
+      {
+        "id": "transport_car",
+        "angielski": "car",
+        "polski": "samochód",
+        "obrazek": "/images/words/car.webp",
+        "audio": "/audio/car.mp3"
+      },
+      {
+        "id": "transport_hotel",
+        "angielski": "hotel",
+        "polski": "hotel",
+        "obrazek": "/images/words/hotel.webp",
+        "audio": "/audio/hotel.mp3"
+      },
+      {
+        "id": "transport_lake",
+        "angielski": "lake",
+        "polski": "jezioro",
+        "obrazek": "/images/words/lake.webp",
+        "audio": "/audio/lake.mp3"
+      },
+      {
+        "id": "transport_moon",
+        "angielski": "moon",
+        "polski": "księżyc",
+        "obrazek": "/images/words/moon.webp",
+        "audio": "/audio/moon.mp3"
+      },
+      {
+        "id": "transport_motorbike",
+        "angielski": "motorbike",
+        "polski": "motocykl",
+        "obrazek": "/images/words/motorbike.webp",
+        "audio": "/audio/motorbike.mp3"
+      },
+      {
+        "id": "transport_mountain",
+        "angielski": "mountain",
+        "polski": "góra",
+        "obrazek": "/images/words/mountain.webp",
+        "audio": "/audio/mountain.mp3"
+      },
+      {
+        "id": "transport_passport",
+        "angielski": "passport",
+        "polski": "paszport",
+        "obrazek": "/images/words/passport.webp",
+        "audio": "/audio/passport.mp3"
+      },
+      {
+        "id": "transport_plane",
+        "angielski": "plane",
+        "polski": "samolot",
+        "obrazek": "/images/words/plane.webp",
+        "audio": "/audio/plane.mp3"
+      },
+      {
+        "id": "transport_railway_station",
+        "angielski": "railway station",
+        "polski": "stacja kolejowa",
+        "obrazek": "/images/words/railway_station.webp",
+        "audio": "/audio/railway_station.mp3"
+      },
+      {
+        "id": "transport_sand",
+        "angielski": "sand",
+        "polski": "piasek",
+        "obrazek": "/images/words/sand.webp",
+        "audio": "/audio/sand.mp3"
+      },
+      {
+        "id": "transport_sea",
+        "angielski": "sea",
+        "polski": "morze",
+        "obrazek": "/images/words/sea.webp",
+        "audio": "/audio/sea.mp3"
+      },
+      {
+        "id": "transport_stars",
+        "angielski": "stars",
+        "polski": "gwiazdy",
+        "obrazek": "/images/words/stars.webp",
+        "audio": "/audio/stars.mp3"
+      },
+      {
+        "id": "transport_suitcase",
+        "angielski": "suitcase",
+        "polski": "kufer",
+        "obrazek": "/images/words/suitcase.webp",
+        "audio": "/audio/suitcase.mp3"
+      },
+      {
+        "id": "transport_taxi",
+        "angielski": "taxi",
+        "polski": "taksówka",
+        "obrazek": "/images/words/taxi.webp",
+        "audio": "/audio/taxi.mp3"
+      },
+      {
+        "id": "transport_ticket",
+        "angielski": "ticket",
+        "polski": "bilet",
+        "obrazek": "/images/words/ticket.webp",
+        "audio": "/audio/ticket.mp3"
+      },
+      {
+        "id": "transport_train",
+        "angielski": "train",
+        "polski": "pociąg",
+        "obrazek": "/images/words/train.webp",
+        "audio": "/audio/train.mp3"
+      },
+      {
+        "id": "transport_tram",
+        "angielski": "tram",
+        "polski": "tramwaj",
+        "obrazek": "/images/words/tram.webp",
+        "audio": "/audio/tram.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "pogoda-po-angielsku-dla-dzieci",
+    "nazwa": "pogoda",
+    "tytul": "Pogoda po angielsku dla dzieci",
+    "obrazek": "/images/categories/weather.webp",
+    "naglowek": "Jak jest dziś pogoda? Zjawiska pogodowe po angielsku z obrazkami.",
+    "opis": "Witaj w kategorii, która pozwoli Twojemu dziecku swobodnie rozmawiać o tym, co za oknem! Z Mówiś nauka pogody po angielsku to czysta przyjemność, pełna kolorowych ilustracji i wyraźnych nagrań wymowy. Niezależnie od tego, czy świeci słońce (sun), pada deszcz (rain), czy szaleje burza (storm), nasza platforma pomoże opanować najważniejsze słówka o pogodzie dla dzieci.\nOd słońca do burzy – angielskie słówka pogodowe\nW tej sekcji Twoje dziecko pozna zjawiska pogodowe po angielsku, od tych codziennych, jak chmura (cloud) czy wiatr (wind), po bardziej wyjątkowe, jak tęcza (rainbow) czy błyskawica (lightning). Przygotowaliśmy również słownictwo związane z zimowymi zjawiskami, jak śnieg (snow) i szron (frost). To doskonała baza, by dziecko mogło opisać pogodę po angielsku w każdej porze roku.\nIdealne materiały do nauki pogody po angielsku\nNasz interaktywny słownik obrazkowy to świetne materiały do nauki angielskiego dla dzieci, które sprawiają, że poznawanie nowych słówek jest intuicyjne i skuteczne. Każdy obrazek został starannie przygotowany, aby ułatwić zapamiętywanie, a funkcja lektora pomaga w opanowaniu poprawnej wymowy. Zacznijcie pogodową przygodę z Mówiś już dziś!",
+    "slowa": [
+      {
+        "id": "weather_cloud",
+        "angielski": "cloud",
+        "polski": "chmura",
+        "obrazek": "/images/words/cloud.webp",
+        "audio": "/audio/cloud.mp3"
+      },
+      {
+        "id": "weather_fog",
+        "angielski": "fog",
+        "polski": "mgła",
+        "obrazek": "/images/words/fog.webp",
+        "audio": "/audio/fog.mp3"
+      },
+      {
+        "id": "weather_frost",
+        "angielski": "frost",
+        "polski": "szron",
+        "obrazek": "/images/words/frost.webp",
+        "audio": "/audio/frost.mp3"
+      },
+      {
+        "id": "weather_hail",
+        "angielski": "hail",
+        "polski": "grad",
+        "obrazek": "/images/words/hail.webp",
+        "audio": "/audio/hail.mp3"
+      },
+      {
+        "id": "weather_ice",
+        "angielski": "ice",
+        "polski": "lód",
+        "obrazek": "/images/words/ice.webp",
+        "audio": "/audio/ice.mp3"
+      },
+      {
+        "id": "weather_lightning",
+        "angielski": "lightning",
+        "polski": "błyskawica",
+        "obrazek": "/images/words/lightning.webp",
+        "audio": "/audio/lightning.mp3"
+      },
+      {
+        "id": "weather_puddle",
+        "angielski": "puddle",
+        "polski": "kałuża",
+        "obrazek": "/images/words/puddle.webp",
+        "audio": "/audio/puddle.mp3"
+      },
+      {
+        "id": "weather_rain",
+        "angielski": "rain",
+        "polski": "deszcz",
+        "obrazek": "/images/words/rain.webp",
+        "audio": "/audio/rain.mp3"
+      },
+      {
+        "id": "weather_rainbow",
+        "angielski": "rainbow",
+        "polski": "tęcza",
+        "obrazek": "/images/words/rainbow.webp",
+        "audio": "/audio/rainbow.mp3"
+      },
+      {
+        "id": "weather_sky",
+        "angielski": "sky",
+        "polski": "niebo",
+        "obrazek": "/images/words/sky.webp",
+        "audio": "/audio/sky.mp3"
+      },
+      {
+        "id": "weather_snow",
+        "angielski": "snow",
+        "polski": "śnieg",
+        "obrazek": "/images/words/snow.webp",
+        "audio": "/audio/snow.mp3"
+      },
+      {
+        "id": "weather_snowflake",
+        "angielski": "snowflake",
+        "polski": "płatek śniegu",
+        "obrazek": "/images/words/snowflake.webp",
+        "audio": "/audio/snowflake.mp3"
+      },
+      {
+        "id": "weather_storm",
+        "angielski": "storm",
+        "polski": "burza",
+        "obrazek": "/images/words/storm.webp",
+        "audio": "/audio/storm.mp3"
+      },
+      {
+        "id": "weather_sun",
+        "angielski": "sun",
+        "polski": "słońce",
+        "obrazek": "/images/words/sun.webp",
+        "audio": "/audio/sun.mp3"
+      },
+      {
+        "id": "weather_sunshine",
+        "angielski": "sunshine",
+        "polski": "słoneczne światło",
+        "obrazek": "/images/words/sunshine.webp",
+        "audio": "/audio/sunshine.mp3"
+      },
+      {
+        "id": "weather_thunder",
+        "angielski": "thunder",
+        "polski": "grzmot",
+        "obrazek": "/images/words/thunder.webp",
+        "audio": "/audio/thunder.mp3"
+      },
+      {
+        "id": "weather_weather",
+        "angielski": "weather",
+        "polski": "pogoda",
+        "obrazek": "/images/words/weather.webp",
+        "audio": "/audio/weather.mp3"
+      },
+      {
+        "id": "weather_wind",
+        "angielski": "wind",
+        "polski": "wiatr",
+        "obrazek": "/images/words/wind.webp",
+        "audio": "/audio/wind.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "przeciwienstwa-po-angielsku",
+    "nazwa": "przeciwieństwa",
+    "tytul": "Przeciwieństwa po angielsku dla dzieci",
+    "obrazek": "/images/categories/opposites.webp",
+    "naglowek": "Duży czy mały? Gorący czy zimny? Odkryj pary angielskich przeciwieństw z obrazkami.",
+    "opis": "Witamy w kategorii pełnej kontrastów – \"Przeciwieństwa\"! To tutaj Twoje dziecko wyruszy w fascynującą podróż po świecie antonimów, ucząc się, jak opisywać różnice w języku angielskim. Nasz interaktywny słownik obrazkowy sprawia, że nauka przeciwieństw po angielsku staje się angażującą i wesołą zabawą. Dzięki czytelnym ilustracjom przedstawiającym kontrastujące ze sobą pojęcia oraz wyraźnym nagraniom wymowy, maluchy z łatwością zrozumieją i zapamiętają angielskie przeciwieństwa.\nW tej sekcji odkryjemy wspólnie, jakie są przeciwieństwa po angielsku i dlaczego są tak ważne w codziennej komunikacji. Dzieci poznają takie pary przeciwieństw po angielsku jak duży (big) i mały (small), gorący (hot) i zimny (cold) czy szybki (fast) i wolny (slow). Nasz słownik obrazkowy przeciwieństwa został starannie przygotowany, aby pomóc dzieciom, w tym przedszkolakom, zrozumieć abstrakcyjne pojęcia poprzez konkretne przykłady wizualne. To doskonały sposób na wzbogacenie słownictwa i rozwijanie umiejętności logicznego myślenia.\nOpanowanie przeciwieństw po angielsku dla dzieci to kluczowy element nauki języka, który pozwala na bardziej precyzyjne opisywanie świata. Zachęcamy do wspólnego odkrywania naszej galerii kontrastów i porównywania różnych cech przedmiotów, osób czy zjawisk. Zobaczcie, jak szybko Wasze pociechy zaczną używać słówek angielskich o przeciwieństwach w swoich pierwszych zdaniach! Zacznijcie naukę już dziś i cieszcie się z postępów w rozumieniu podstawowych przeciwieństw po angielsku dla dzieci.",
+    "slowa": [
+      {
+        "id": "big",
+        "angielski": "big",
+        "polski": "duży",
+        "obrazek": "/images/words/big.webp",
+        "audio": "/audio/big.mp3"
+      },
+      {
+        "id": "small",
+        "angielski": "small",
+        "polski": "mały",
+        "obrazek": "/images/words/small.webp",
+        "audio": "/audio/small.mp3"
+      },
+      {
+        "id": "dirty",
+        "angielski": "dirty",
+        "polski": "brudny",
+        "obrazek": "/images/words/dirty.webp",
+        "audio": "/audio/dirty.mp3"
+      },
+      {
+        "id": "clean",
+        "angielski": "clean",
+        "polski": "czysty",
+        "obrazek": "/images/words/clean.webp",
+        "audio": "/audio/clean.mp3"
+      },
+      {
+        "id": "long",
+        "angielski": "long",
+        "polski": "długi",
+        "obrazek": "/images/words/long.webp",
+        "audio": "/audio/long.mp3"
+      },
+      {
+        "id": "short",
+        "angielski": "short",
+        "polski": "krótki",
+        "obrazek": "/images/words/short.webp",
+        "audio": "/audio/short.mp3"
+      },
+      {
+        "id": "yes",
+        "angielski": "yes",
+        "polski": "tak",
+        "obrazek": "/images/words/yes.webp",
+        "audio": "/audio/yes.mp3"
+      },
+      {
+        "id": "no",
+        "angielski": "no",
+        "polski": "nie",
+        "obrazek": "/images/words/no.webp",
+        "audio": "/audio/no.mp3"
+      },
+      {
+        "id": "good",
+        "angielski": "good",
+        "polski": "dobry",
+        "obrazek": "/images/words/good.webp",
+        "audio": "/audio/good.mp3"
+      },
+      {
+        "id": "evil",
+        "angielski": "evil",
+        "polski": "zły",
+        "obrazek": "/images/words/evil.webp",
+        "audio": "/audio/evil.mp3"
+      },
+      {
+        "id": "hot",
+        "angielski": "hot",
+        "polski": "gorący",
+        "obrazek": "/images/words/hot.webp",
+        "audio": "/audio/hot.mp3"
+      },
+      {
+        "id": "cold",
+        "angielski": "cold",
+        "polski": "zimny",
+        "obrazek": "/images/words/cold.webp",
+        "audio": "/audio/cold.mp3"
+      },
+      {
+        "id": "opposites_up",
+        "angielski": "up",
+        "polski": "góra",
+        "obrazek": "/images/words/up.webp",
+        "audio": "/audio/up.mp3"
+      },
+      {
+        "id": "opposites_down",
+        "angielski": "down",
+        "polski": "dół",
+        "obrazek": "/images/words/down.webp",
+        "audio": "/audio/down.mp3"
+      },
+      {
+        "id": "fast",
+        "angielski": "fast",
+        "polski": "szybki",
+        "obrazek": "/images/words/fast.webp",
+        "audio": "/audio/fast.mp3"
+      },
+      {
+        "id": "slow",
+        "angielski": "slow",
+        "polski": "wolny",
+        "obrazek": "/images/words/slow.webp",
+        "audio": "/audio/slow.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "rodzina-po-angielsku",
+    "nazwa": "rodzina",
+    "tytul": "Rodzina po angielsku dla dzieci",
+    "obrazek": "/images/categories/family.webp",
+    "naglowek": "Członkowie rodziny po angielsku – poznaj nazwy mamy, taty, rodzeństwa i innych bliskich.",
+    "opis": "Witamy w kategorii, która jest sercu najbliższa – \"Rodzina\"! To tutaj Twoje dziecko pozna angielskie nazwy członków rodziny, tych najważniejszych osób w jego życiu. Nasz interaktywny słownik obrazkowy został stworzony, by nauka o rodzinie po angielsku była dla dzieci ciekawą i radosną przygodą. Dzięki barwnym ilustracjom przedstawiającym różne konfiguracje rodzinne oraz wyraźnym nagraniom wymowy, maluchy z łatwością przyswoją słówka angielskie dotyczące rodziny.\nW tej sekcji odkryjemy wspólnie, kim jest mama (mother), tata (father), brat (brother), siostra (sister), babcia (grandmother) czy dziadek (grandfather) po angielsku. Poznawanie słownictwa związanego z rodziną po angielsku to fundamentalny krok w nauce języka, który pozwala dzieciom opowiadać o swoich najbliższych. To także świetny sposób na budowanie poczucia tożsamości i dumy ze swojej rodziny. Nasz słownik obrazkowy to idealne narzędzie, które ułatwia zapamiętywanie słówek o rodzinie po angielsku poprzez zabawę i skojarzenia.\nUczymy, jak nazywają się członkowie rodziny po angielsku, prezentując podstawowe i bardziej rozbudowane drzewo genealogiczne w przystępny sposób. Zachęcamy do wspólnej nauki i odkrywania, jak wiele radości może przynieść rozmowa o rodzinie w nowym języku. To doskonała baza do dalszego rozwoju językowego i budowania pewności siebie w posługiwaniu angielskim. Zacznijcie poznawać rodzinę po angielsku dla dzieci już dziś!",
+    "slowa": [
+      {
+        "id": "family_aunt",
+        "angielski": "aunt",
+        "polski": "ciocia",
+        "obrazek": "/images/words/aunt.webp",
+        "audio": "/audio/aunt.mp3"
+      },
+      {
+        "id": "family_brother",
+        "angielski": "brother",
+        "polski": "brat",
+        "obrazek": "/images/words/brother.webp",
+        "audio": "/audio/brother.mp3"
+      },
+      {
+        "id": "family_cousin",
+        "angielski": "cousin",
+        "polski": "kuzyn/kuzynka",
+        "obrazek": "/images/words/cousin.webp",
+        "audio": "/audio/cousin.mp3"
+      },
+      {
+        "id": "family_dad",
+        "angielski": "dad / father",
+        "polski": "tata",
+        "obrazek": "/images/words/father.webp",
+        "audio": "/audio/father.mp3"
+      },
+      {
+        "id": "family_family",
+        "angielski": "family",
+        "polski": "rodzina",
+        "obrazek": "/images/words/family.webp",
+        "audio": "/audio/family.mp3"
+      },
+      {
+        "id": "family_grandpa",
+        "angielski": "grandfather / grandpa",
+        "polski": "dziadek",
+        "obrazek": "/images/words/grandpa.webp",
+        "audio": "/audio/grandpa.mp3"
+      },
+      {
+        "id": "family_grandma",
+        "angielski": "grandmother / grandma",
+        "polski": "babcia",
+        "obrazek": "/images/words/grandma.webp",
+        "audio": "/audio/grandma.mp3"
+      },
+      {
+        "id": "family_mum",
+        "angielski": "mum / mother",
+        "polski": "mama",
+        "obrazek": "/images/words/mother.webp",
+        "audio": "/audio/mother.mp3"
+      },
+      {
+        "id": "family_sister",
+        "angielski": "sister",
+        "polski": "siostra",
+        "obrazek": "/images/words/sister.webp",
+        "audio": "/audio/sister.mp3"
+      },
+      {
+        "id": "family_uncle",
+        "angielski": "uncle",
+        "polski": "wujek",
+        "obrazek": "/images/words/uncle.webp",
+        "audio": "/audio/uncle.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "szkola-przybory-przedmioty-po-angielsku",
+    "nazwa": "szkoła",
+    "tytul": "Szkoła po angielsku dla dzieci",
+    "obrazek": "/images/categories/school.webp",
+    "naglowek": "Witaj w szkole! Angielskie słownictwo związane z klasą, przyborami szkolnymi i przedmiotami.",
+    "opis": "Witajcie w naszym wirtualnym słowniku, w kategorii \"Szkoła\"! To tutaj Twoje dziecko wkroczy do świata nauki, odkrywając angielskie słówka związane ze szkołą, klasą i wszystkim, co się w niej znajduje. Nasz interaktywny słownik obrazkowy sprawia, że poznawanie słownictwa szkolnego po angielsku staje się wesołą przygodą, idealną dla przedszkolaków i uczniów pierwszych klas. Dzięki kolorowym ilustracjom i wyraźnym nagraniom wymowy, każde nowe słówko, od tablicy (blackboard) po ławkę (desk), będzie łatwe do zapamiętania.\nW tej sekcji odpowiemy na pytanie, \"co jest w klasie po angielsku?\". Dzieci poznają angielskie nazwy przyborów szkolnych, takich jak książka (book), ołówek (pencil), kredki (crayons) czy plecak (backpack). Odkryjemy również, jak nazywają się przedmioty szkolne po angielsku dla dzieci, na przykład matematyka (maths) czy plastyka (art). Nasz słownik obrazkowy pomoże zrozumieć, jak opisać wyposażenie klasy po angielsku, a także kim jest nauczyciel (teacher) czy uczeń (student).\nNauka słówek angielskich o szkole to ważny krok w przygotowaniu dziecka do edukacji i rozwijaniu jego umiejętności językowych. Poznawanie zwrotów używanych w szkole po angielsku dla dzieci buduje pewność siebie i ułatwia komunikację. Zachęcamy do wspólnego odkrywania naszej szkolnej galerii słówek i cieszenia się nauką przez zabawę po angielsku. Rozpocznijcie szkolną przygodę z Mówiś już dziś!",
+    "slowa": [
+      {
+        "id": "school_art",
+        "angielski": "art",
+        "polski": "sztuka",
+        "obrazek": "/images/words/art.webp",
+        "audio": "/audio/art.mp3"
+      },
+      {
+        "id": "school_backpack",
+        "angielski": "backpack",
+        "polski": "plecak",
+        "obrazek": "/images/words/backpack.webp",
+        "audio": "/audio/backpack.mp3"
+      },
+      {
+        "id": "school_blackboard",
+        "angielski": "blackboard",
+        "polski": "tablica",
+        "obrazek": "/images/words/blackboard.webp",
+        "audio": "/audio/blackboard.mp3"
+      },
+      {
+        "id": "school_book",
+        "angielski": "book",
+        "polski": "książka",
+        "obrazek": "/images/words/book.webp",
+        "audio": "/audio/book.mp3"
+      },
+      {
+        "id": "school_classroom",
+        "angielski": "classroom",
+        "polski": "klasa",
+        "obrazek": "/images/words/classroom.webp",
+        "audio": "/audio/classroom.mp3"
+      },
+      {
+        "id": "school_close",
+        "angielski": "close",
+        "polski": "zamknąć",
+        "obrazek": "/images/words/close.webp",
+        "audio": "/audio/close.mp3"
+      },
+      {
+        "id": "school_computer",
+        "angielski": "computer",
+        "polski": "komputer",
+        "obrazek": "/images/words/computer.webp",
+        "audio": "/audio/computer.mp3"
+      },
+      {
+        "id": "school_crayon",
+        "angielski": "crayon",
+        "polski": "kredka",
+        "obrazek": "/images/words/crayon.webp",
+        "audio": "/audio/crayon.mp3"
+      },
+      {
+        "id": "school_desk",
+        "angielski": "desk",
+        "polski": "biurko",
+        "obrazek": "/images/words/desk.webp",
+        "audio": "/audio/desk.mp3"
+      },
+      {
+        "id": "school_eraser",
+        "angielski": "eraser",
+        "polski": "gumka",
+        "obrazek": "/images/words/eraser.webp",
+        "audio": "/audio/eraser.mp3"
+      },
+      {
+        "id": "school_glue",
+        "angielski": "glue",
+        "polski": "klej",
+        "obrazek": "/images/words/glue.webp",
+        "audio": "/audio/glue.mp3"
+      },
+      {
+        "id": "school_homework",
+        "angielski": "homework",
+        "polski": "praca domowa",
+        "obrazek": "/images/words/homework.webp",
+        "audio": "/audio/homework.mp3"
+      },
+      {
+        "id": "school_keyboard",
+        "angielski": "keyboard",
+        "polski": "klawiatura",
+        "obrazek": "/images/words/keyboard.webp",
+        "audio": "/audio/keyboard.mp3"
+      },
+      {
+        "id": "school_laptop",
+        "angielski": "laptop",
+        "polski": "laptop",
+        "obrazek": "/images/words/laptop.webp",
+        "audio": "/audio/laptop.mp3"
+      },
+      {
+        "id": "school_math",
+        "angielski": "math",
+        "polski": "matematyka",
+        "obrazek": "/images/words/math.webp",
+        "audio": "/audio/math.mp3"
+      },
+      {
+        "id": "school_notebook",
+        "angielski": "notebook",
+        "polski": "zeszyt",
+        "obrazek": "/images/words/notebook.webp",
+        "audio": "/audio/notebook.mp3"
+      },
+      {
+        "id": "school_open",
+        "angielski": "open",
+        "polski": "otworzyć",
+        "obrazek": "/images/words/open.webp",
+        "audio": "/audio/open.mp3"
+      },
+      {
+        "id": "school_paper",
+        "angielski": "paper",
+        "polski": "papier",
+        "obrazek": "/images/words/paper.webp",
+        "audio": "/audio/paper.mp3"
+      },
+      {
+        "id": "school_pen",
+        "angielski": "pen",
+        "polski": "długopis",
+        "obrazek": "/images/words/pen.webp",
+        "audio": "/audio/pen.mp3"
+      },
+      {
+        "id": "school_pencil",
+        "angielski": "pencil",
+        "polski": "ołówek",
+        "obrazek": "/images/words/pencil.webp",
+        "audio": "/audio/pencil.mp3"
+      },
+      {
+        "id": "school_pencil_case",
+        "angielski": "pencil case",
+        "polski": "piórnik",
+        "obrazek": "/images/words/pencil-case.webp",
+        "audio": "/audio/pencil_case.mp3"
+      },
+      {
+        "id": "school_phone",
+        "angielski": "phone",
+        "polski": "telefon",
+        "obrazek": "/images/words/phone.webp",
+        "audio": "/audio/phone.mp3"
+      },
+      {
+        "id": "school_read",
+        "angielski": "read",
+        "polski": "czytać",
+        "obrazek": "/images/words/read.webp",
+        "audio": "/audio/read.mp3"
+      },
+      {
+        "id": "school_ruler",
+        "angielski": "ruler",
+        "polski": "linijka",
+        "obrazek": "/images/words/ruler.webp",
+        "audio": "/audio/ruler.mp3"
+      },
+      {
+        "id": "school_science",
+        "angielski": "science",
+        "polski": "nauka",
+        "obrazek": "/images/words/science.webp",
+        "audio": "/audio/science.mp3"
+      },
+      {
+        "id": "school_school",
+        "angielski": "school",
+        "polski": "szkoła",
+        "obrazek": "/images/words/school.webp",
+        "audio": "/audio/school.mp3"
+      },
+      {
+        "id": "school_scissors",
+        "angielski": "scissors",
+        "polski": "nożyczki",
+        "obrazek": "/images/words/scisors.webp",
+        "audio": "/audio/scissors.mp3"
+      },
+      {
+        "id": "school_sharpener",
+        "angielski": "sharpener",
+        "polski": "temperówka",
+        "obrazek": "/images/words/sharpener.webp",
+        "audio": "/audio/sharpener.mp3"
+      },
+      {
+        "id": "school_student",
+        "angielski": "student",
+        "polski": "uczeń",
+        "obrazek": "/images/words/student.webp",
+        "audio": "/audio/student.mp3"
+      },
+      {
+        "id": "school_teacher",
+        "angielski": "teacher",
+        "polski": "nauczyciel",
+        "obrazek": "/images/words/teacher.webp",
+        "audio": "/audio/teacher.mp3"
+      },
+      {
+        "id": "school_walk",
+        "angielski": "walk",
+        "polski": "chodzić",
+        "obrazek": "/images/words/walk.webp",
+        "audio": "/audio/walk.mp3"
+      },
+      {
+        "id": "school_write",
+        "angielski": "write",
+        "polski": "pisać",
+        "obrazek": "/images/words/write.webp",
+        "audio": "/audio/write.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "ubrania-po-angielsku",
+    "nazwa": "ubrania",
+    "tytul": "Ubrania po angielsku dla dzieci",
+    "obrazek": "/images/categories/clothes.webp",
+    "naglowek": "Naucz się nazw ubrań i części garderoby po angielsku – kolorowe ilustracje i słówka dla przedszkolaków.",
+    "opis": "Zapraszamy do kolorowego świata mody w kategorii \"Ubrania\"! Tutaj Twoje dziecko odkryje angielskie nazwy ubrań, które nosimy każdego dnia. Nasz interaktywny słownik obrazkowy zamienia naukę ubrań po angielsku dla dzieci w prawdziwą frajdę. Dzięki barwnym ilustracjom i wyraźnym nagraniom wymowy, maluchy z łatwością przyswoją słówka angielskie dotyczące ubrań, takie jak koszulka (t-shirt), spodnie (trousers), sukienka (dress) czy buty (shoes).\nW tej sekcji znajdziecie szeroki wybór części garderoby po angielsku dla dzieci, od codziennych strojów po te na specjalne okazje. Odkrywanie, jak nazywają się poszczególne elementy ubioru, to doskonały sposób na wzbogacenie słownictwa i oswojenie się z językiem angielskim w praktyczny sposób. Pomagamy zrozumieć, że angielski dla dzieci może być prosty i przyjemny.\nNasz słownik obrazkowy to idealne narzędzie do nauki przez zabawę, wspierające rozwój językowy przedszkolaków i dzieci w wieku szkolnym. Poznawanie nazw ubrań po angielsku staje się przygodą, która rozwija ciekawość i buduje pewność siebie w posługiwaniu się nowymi słówkami. Zachęcamy do wspólnego odkrywania naszej garderoby pełnej angielskich słówek o ubraniach i cieszenia się postępami w nauce!",
+    "slowa": [
+      {
+        "id": "clothes_bag",
+        "angielski": "bag",
+        "polski": "torba",
+        "obrazek": "/images/words/bag.webp",
+        "audio": "/audio/bag.mp3"
+      },
+      {
+        "id": "clothes_clothes",
+        "angielski": "clothes",
+        "polski": "ubrania",
+        "obrazek": "/images/words/clothes.webp",
+        "audio": "/audio/clothes.mp3"
+      },
+      {
+        "id": "clothes_dress",
+        "angielski": "dress",
+        "polski": "sukienka",
+        "obrazek": "/images/words/dress.webp",
+        "audio": "/audio/dress.mp3"
+      },
+      {
+        "id": "clothes_glasses",
+        "angielski": "glasses",
+        "polski": "okulary",
+        "obrazek": "/images/words/glasses.webp",
+        "audio": "/audio/glasses.mp3"
+      },
+      {
+        "id": "clothes_hat",
+        "angielski": "hat",
+        "polski": "kapelusz",
+        "obrazek": "/images/words/hat.webp",
+        "audio": "/audio/hat.mp3"
+      },
+      {
+        "id": "clothes_jacket",
+        "angielski": "jacket",
+        "polski": "kurtka",
+        "obrazek": "/images/words/jacket.webp",
+        "audio": "/audio/jacket.mp3"
+      },
+      {
+        "id": "clothes_jeans",
+        "angielski": "jeans",
+        "polski": "dżinsy",
+        "obrazek": "/images/words/jeans.webp",
+        "audio": "/audio/jeans.mp3"
+      },
+      {
+        "id": "clothes_jumper",
+        "angielski": "jumper",
+        "polski": "sweter",
+        "obrazek": "/images/words/jumper.webp",
+        "audio": "/audio/jumper.mp3"
+      },
+      {
+        "id": "clothes_scarf",
+        "angielski": "scarf",
+        "polski": "szalik",
+        "obrazek": "/images/words/scarf.webp",
+        "audio": "/audio/scarf.mp3"
+      },
+      {
+        "id": "clothes_shirt",
+        "angielski": "shirt",
+        "polski": "koszula",
+        "obrazek": "/images/words/shirt.webp",
+        "audio": "/audio/shirt.mp3"
+      },
+      {
+        "id": "clothes_shoe",
+        "angielski": "shoe",
+        "polski": "but",
+        "obrazek": "/images/words/shoe.webp",
+        "audio": "/audio/shoe.mp3"
+      },
+      {
+        "id": "clothes_skirt",
+        "angielski": "skirt",
+        "polski": "spódnica",
+        "obrazek": "/images/words/skirt.webp",
+        "audio": "/audio/skirt.mp3"
+      },
+      {
+        "id": "clothes_sock",
+        "angielski": "sock",
+        "polski": "skarpeta",
+        "obrazek": "/images/words/sock.webp",
+        "audio": "/audio/sock.mp3"
+      },
+      {
+        "id": "clothes_tshirt",
+        "angielski": "T-shirt",
+        "polski": "koszulka",
+        "obrazek": "/images/words/t-shirt.webp",
+        "audio": "/audio/t-shirt.mp3"
+      },
+      {
+        "id": "clothes_trousers",
+        "angielski": "trousers",
+        "polski": "spodnie",
+        "obrazek": "/images/words/trousers.webp",
+        "audio": "/audio/trousers.mp3"
+      },
+      {
+        "id": "clothes_watch",
+        "angielski": "watch",
+        "polski": "zegarek",
+        "obrazek": "/images/words/watch.webp",
+        "audio": "/audio/watch.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "uczucia-emocje-po-angielsku",
+    "nazwa": "uczucia i emocje",
+    "tytul": "Uczucia i emocje po angielsku dla dzieci",
+    "obrazek": "/images/categories/emotions.webp",
+    "naglowek": "Opisz swoje samopoczucie! Angielskie słówka na emocje, nastroje i uczucia dla najmłodszych.",
+    "opis": "Zapraszamy do świata wewnętrznych przeżyć w kategorii \"Uczucia i emocje\"! To niezwykle ważne, aby dzieci potrafiły rozpoznawać, nazywać i rozumieć to, co czują – a dzięki naszemu słownikowi obrazkowemu, mogą to robić także po angielsku. Nauka uczuć i emocji po angielsku staje się tu przystępną i angażującą zabawą. Przygotowaliśmy kolorowe ilustracje przedstawiające różne stany emocjonalne oraz wyraźne nagrania wymowy, by każde angielskie słówko opisujące emocje było łatwe do zrozumienia i zapamiętania.\nW tej sekcji maluchy odkryją, jak wyrazić radość (happy), smutek (sad), złość (angry) czy strach (scared) w języku angielskim. Poznawanie słówek angielskich na emocje i nastroje jest kluczowe dla rozwoju inteligencji emocjonalnej oraz umiejętności komunikacyjnych. Nasz interaktywny słownik obrazkowy pomoże dzieciom nie tylko opanować uczucia po angielsku, ale także lepiej zrozumieć samych siebie i innych. To doskonałe narzędzie dla przedszkolaków i dzieci w wieku szkolnym, wspierające ich rozwój w przyjazny sposób.\nOdkrywanie, jak opisać nastrój po angielsku, otwiera drzwi do pełniejszego wyrażania siebie. Dzięki nauce emocji po angielsku dla dzieci, maluchy zyskują cenne narzędzia do budowania relacji i radzenia sobie w różnych sytuacjach. Zachęcamy do wspólnego odkrywania bogactwa słówek angielskich o uczuciach i wspierania dzieci w tej ważnej podróży po świecie emocji. Zacznijcie naukę już dziś!",
+    "slowa": [
+      {
+        "id": "emotions_happy",
+        "angielski": "happy",
+        "polski": "szczęśliwy",
+        "obrazek": "/images/words/happy.webp",
+        "audio": "/audio/happy.mp3"
+      },
+      {
+        "id": "emotions_sad",
+        "angielski": "sad",
+        "polski": "smutny",
+        "obrazek": "/images/words/sad.webp",
+        "audio": "/audio/sad.mp3"
+      },
+      {
+        "id": "emotions_scared",
+        "angielski": "scared",
+        "polski": "przestraszony",
+        "obrazek": "/images/words/scared.webp",
+        "audio": "/audio/scared.mp3"
+      },
+      {
+        "id": "emotions_angry",
+        "angielski": "angry",
+        "polski": "zły",
+        "obrazek": "/images/words/angry.webp",
+        "audio": "/audio/angry.mp3"
+      },
+      {
+        "id": "emotions_smile",
+        "angielski": "smile",
+        "polski": "uśmiech",
+        "obrazek": "/images/words/smile.webp",
+        "audio": "/audio/smile.mp3"
+      },
+      {
+        "id": "emotions_tired",
+        "angielski": "tired",
+        "polski": "zmęczony",
+        "obrazek": "/images/words/tired.webp",
+        "audio": "/audio/tired.mp3"
+      },
+      {
+        "id": "emotions_worry",
+        "angielski": "worry",
+        "polski": "zmartwienie",
+        "obrazek": "/images/words/worry.webp",
+        "audio": "/audio/worry.mp3"
+      },
+      {
+        "id": "emotions_enjoy",
+        "angielski": "enjoy",
+        "polski": "cieszyć się",
+        "obrazek": "/images/words/enjoy.webp",
+        "audio": "/audio/enjoy.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "wies-gospodarstwo-po-angielsku",
+    "nazwa": "wieś i gospodarstwo",
+    "tytul": "Wieś i gospodarstwo po angielsku dla dzieci",
+    "obrazek": "/images/categories/village.webp",
+    "naglowek": "Życie na wsi – poznaj angielskie nazwy budynków gospodarskich, narzędzi i elementów wiejskiego krajobrazu.",
+    "opis": "Witajcie w sielskiej kategorii \"Wieś i gospodarstwo\"! To tutaj mali odkrywcy poznają uroki życia na wsi po angielsku, odkrywając słówka związane z farmą, pracą rolnika i otaczającą przyrodą. Nasz interaktywny słownik obrazkowy sprawia, że nauka o wsi i gospodarstwie po angielsku staje się fascynującą przygodą. Dzięki barwnym ilustracjom i wyraźnym nagraniom wymowy, dzieci z łatwością przyswoją angielskie nazwy budynków, narzędzi i wszystkiego, co tworzy wiejski krajobraz.\nW tej sekcji wspólnie odkryjemy, co jest na wsi po angielsku. Dzieci poznają angielskie nazwy budynków gospodarskich, takich jak stodoła (barn) czy kurnik (henhouse), a także narzędzi rolniczych, na przykład traktor (tractor) czy widły (pitchfork). Odkryjemy również, jak po angielsku nazywają się charakterystyczne elementy wiejskiego krajobrazu – pole (field), łąka (meadow) czy sad (orchard). To doskonała okazja, by przybliżyć dzieciom świat natury i pracy na roli, jednocześnie ucząc je podstawowych słówek angielskich związanych z farmą. Nasz słownik obrazkowy to idealne narzędzie dla miłośników przyrody, wspierające naukę słówek o wsi po angielsku.\nPoznawanie słownictwa związanego z wsią i gospodarstwem po angielsku to nie tylko nauka, ale także świetny sposób na rozbudzenie ciekawości otaczającym światem. Zachęcamy do wspólnego odkrywania, jak wiele radości może przynieść rozmowa o wiejskim życiu w języku angielskim. Zacznijcie przygodę z Mówiś już dziś i zobaczcie, jak Wasze pociechy z entuzjazmem będą poznawać słówka angielskie – wieś i jej sekrety!",
+    "slowa": [
+      {
+        "id": "countryside_barn",
+        "angielski": "barn",
+        "polski": "stodoła",
+        "obrazek": "/images/words/barn.webp",
+        "audio": "/audio/barn.mp3"
+      },
+      {
+        "id": "countryside_bridge",
+        "angielski": "bridge",
+        "polski": "most",
+        "obrazek": "/images/words/bridge.webp",
+        "audio": "/audio/bridge.mp3"
+      },
+      {
+        "id": "countryside_church",
+        "angielski": "church",
+        "polski": "kościół",
+        "obrazek": "/images/words/church.webp",
+        "audio": "/audio/church.mp3"
+      },
+      {
+        "id": "countryside_cottage",
+        "angielski": "cottage",
+        "polski": "domek",
+        "obrazek": "/images/words/cottage.webp",
+        "audio": "/audio/cottage.mp3"
+      },
+      {
+        "id": "countryside_farm",
+        "angielski": "farm",
+        "polski": "farma",
+        "obrazek": "/images/words/farm.webp",
+        "audio": "/audio/farm.mp3"
+      },
+      {
+        "id": "countryside_fence",
+        "angielski": "fence",
+        "polski": "płot",
+        "obrazek": "/images/words/fence.webp",
+        "audio": "/audio/fence.mp3"
+      },
+      {
+        "id": "countryside_field",
+        "angielski": "field",
+        "polski": "pole",
+        "obrazek": "/images/words/field.webp",
+        "audio": "/audio/field.mp3"
+      },
+      {
+        "id": "countryside_flower",
+        "angielski": "flower",
+        "polski": "kwiat",
+        "obrazek": "/images/words/flower.webp",
+        "audio": "/audio/flower.mp3"
+      },
+      {
+        "id": "forest_mud",
+        "angielski": "mud",
+        "polski": "błoto",
+        "obrazek": "/images/words/mud.webp",
+        "audio": "/audio/mud.mp3"
+      },
+      {
+        "id": "countryside_henhouse",
+        "angielski": "henhouse",
+        "polski": "kurnik",
+        "obrazek": "/images/words/henhouse.webp",
+        "audio": "/audio/henhouse.mp3"
+      },
+      {
+        "id": "countryside_meadow",
+        "angielski": "meadow",
+        "polski": "łąka",
+        "obrazek": "/images/words/meadow.webp",
+        "audio": "/audio/meadow.mp3"
+      },
+      {
+        "id": "countryside_orchard",
+        "angielski": "orchard",
+        "polski": "sad",
+        "obrazek": "/images/words/orchard.webp",
+        "audio": "/audio/orchard.mp3"
+      },
+      {
+        "id": "countryside_pitchfork",
+        "angielski": "pitchfork",
+        "polski": "widły",
+        "obrazek": "/images/words/pitchfork.webp",
+        "audio": "/audio/pitchfork.mp3"
+      },
+      {
+        "id": "countryside_pond",
+        "angielski": "pond",
+        "polski": "staw",
+        "obrazek": "/images/words/pond.webp",
+        "audio": "/audio/pond.mp3"
+      },
+      {
+        "id": "countryside_river",
+        "angielski": "river",
+        "polski": "rzeka",
+        "obrazek": "/images/words/river.webp",
+        "audio": "/audio/river.mp3"
+      },
+      {
+        "id": "countryside_scarecrow",
+        "angielski": "scarecrow",
+        "polski": "strach na wróble",
+        "obrazek": "/images/words/scarecrow.webp",
+        "audio": "/audio/scarecrow.mp3"
+      },
+      {
+        "id": "countryside_shed",
+        "angielski": "shed",
+        "polski": "szopa",
+        "obrazek": "/images/words/shed.webp",
+        "audio": "/audio/shed.mp3"
+      },
+      {
+        "id": "countryside_shovel",
+        "angielski": "shovel",
+        "polski": "łopata",
+        "obrazek": "/images/words/shovel.webp",
+        "audio": "/audio/shovel.mp3"
+      },
+      {
+        "id": "countryside_stable",
+        "angielski": "stable",
+        "polski": "stajnia",
+        "obrazek": "/images/words/stable.webp",
+        "audio": "/audio/stable.mp3"
+      },
+      {
+        "id": "countryside_tool",
+        "angielski": "tool",
+        "polski": "narzędzie",
+        "obrazek": "/images/words/tool.webp",
+        "audio": "/audio/tool.mp3"
+      },
+      {
+        "id": "countryside_tractor",
+        "angielski": "tractor",
+        "polski": "traktor",
+        "obrazek": "/images/words/tractor.webp",
+        "audio": "/audio/tractor.mp3"
+      },
+      {
+        "id": "countryside_well",
+        "angielski": "well",
+        "polski": "studnia",
+        "obrazek": "/images/words/well.webp",
+        "audio": "/audio/well.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "zabawy-aktywnosci-po-angielsku",
+    "nazwa": "zabawy i aktywności",
+    "tytul": "Zabawy i aktywności po angielsku dla dzieci",
+    "obrazek": "/images/categories/fun.webp",
+    "naglowek": "Angielski przez ruch i zabawę! Słówka związane z grami, sportem, czasem wolnym i ulubionymi czynnościami.",
+    "opis": "Witaj w najbardziej energetycznej kategorii – \"Zabawy i aktywności\"! To tutaj Twoje dziecko odkryje, jak wiele radości może dać nauka angielskiego przez zabawę i ruch. Nasz interaktywny słownik obrazkowy został stworzony, aby pokazać, że angielski dla dzieci to świetna zabawa. Dzięki dynamicznym ilustracjom i wyraźnym nagraniom wymowy, maluchy z łatwością przyswoją angielskie słówka związane z grami, sportem i ulubionymi sposobami spędzania czasu wolnego.\nW tej sekcji dzieci poznają nazwy czynności po angielsku, od prostych czasowników opisujących codzienne aktywności, po bardziej złożone określenia związane z różnymi dyscyplinami sportowymi czy popularnymi grami. Odkryjemy, jak po angielsku powiedzieć \"biegać\" (run), \"skakać\" (jump), \"grać w piłkę\" (play football) czy \"rysować\" (draw). Nasz słownik obrazkowy to doskonałe narzędzie do nauki aktywności po angielsku dla dzieci, w tym również nazw zabawek po angielsku, takich jak lalka (doll) czy miś (teddy bear).\nUczymy, że angielski dla dzieci to przede wszystkim zabawa i odkrywanie świata. Poznawanie słówek angielskich dotyczących zabaw i aktywności fizycznej wspiera nie tylko rozwój językowy, ale także motoryczny i społeczny. Zachęcamy do wspólnego przeglądania, naśladowania i powtarzania nowych zwrotów. Zobaczcie, jak szybko Wasze pociechy zaczną z entuzjazmem opowiadać o swoich ulubionych zabawach i aktywnościach po angielsku! To doskonały sposób na aktywne i radosne przyswajanie języka.",
+    "slowa": [
+      {
+        "id": "fun_ball",
+        "angielski": "ball",
+        "polski": "piłka",
+        "obrazek": "/images/words/ball.webp",
+        "audio": "/audio/ball.mp3"
+      },
+      {
+        "id": "fun_balloon",
+        "angielski": "balloon",
+        "polski": "balon",
+        "obrazek": "/images/words/balloon.webp",
+        "audio": "/audio/balloon.mp3"
+      },
+      {
+        "id": "fun_basketball",
+        "angielski": "basketball",
+        "polski": "koszykówka",
+        "obrazek": "/images/words/basketball.webp",
+        "audio": "/audio/basketball.mp3"
+      },
+      {
+        "id": "fun_birthday",
+        "angielski": "birthday",
+        "polski": "urodziny",
+        "obrazek": "/images/words/birthday.webp",
+        "audio": "/audio/birthday.mp3"
+      },
+      {
+        "id": "fun_catch",
+        "angielski": "catch",
+        "polski": "łapać",
+        "obrazek": "/images/words/catch.webp",
+        "audio": "/audio/catch.mp3"
+      },
+      {
+        "id": "fun_dance",
+        "angielski": "dance",
+        "polski": "tańczyć",
+        "obrazek": "/images/words/dance.webp",
+        "audio": "/audio/dance.mp3"
+      },
+      {
+        "id": "fun_doll",
+        "angielski": "doll",
+        "polski": "lalka",
+        "obrazek": "/images/words/doll.webp",
+        "audio": "/audio/doll.mp3"
+      },
+      {
+        "id": "fun_drawing",
+        "angielski": "draw / drawing",
+        "polski": "rysować / rysunek",
+        "obrazek": "/images/words/draw.webp",
+        "audio": "/audio/draw.mp3"
+      },
+      {
+        "id": "fun_football",
+        "angielski": "football",
+        "polski": "piłka nożna",
+        "obrazek": "/images/words/football.webp",
+        "audio": "/audio/football.mp3"
+      },
+      {
+        "id": "fun_game",
+        "angielski": "game",
+        "polski": "gra",
+        "obrazek": "/images/words/game.webp",
+        "audio": "/audio/game.mp3"
+      },
+      {
+        "id": "fun_guitar",
+        "angielski": "guitar",
+        "polski": "gitara",
+        "obrazek": "/images/words/guitar.webp",
+        "audio": "/audio/guitar.mp3"
+      },
+      {
+        "id": "fun_jump",
+        "angielski": "jump",
+        "polski": "skakać",
+        "obrazek": "/images/words/jump.webp",
+        "audio": "/audio/jump.mp3"
+      },
+      {
+        "id": "fun_kite",
+        "angielski": "kite",
+        "polski": "latawiec",
+        "obrazek": "/images/words/kite.webp",
+        "audio": "/audio/kite.mp3"
+      },
+      {
+        "id": "fun_music",
+        "angielski": "music",
+        "polski": "muzyka",
+        "obrazek": "/images/words/music.webp",
+        "audio": "/audio/music.mp3"
+      },
+      {
+        "id": "fun_painting",
+        "angielski": "paint / painting",
+        "polski": "malować / obraz",
+        "obrazek": "/images/words/painting.webp",
+        "audio": "/audio/painting.mp3"
+      },
+      {
+        "id": "fun_party",
+        "angielski": "party",
+        "polski": "przyjęcie",
+        "obrazek": "/images/words/party.webp",
+        "audio": "/audio/party.mp3"
+      },
+      {
+        "id": "fun_piano",
+        "angielski": "piano",
+        "polski": "pianino",
+        "obrazek": "/images/words/piano.webp",
+        "audio": "/audio/piano.mp3"
+      },
+      {
+        "id": "fun_play",
+        "angielski": "play",
+        "polski": "bawić się",
+        "obrazek": "/images/words/play.webp",
+        "audio": "/audio/play.mp3"
+      },
+      {
+        "id": "fun_playground",
+        "angielski": "playground",
+        "polski": "plac zabaw",
+        "obrazek": "/images/words/playground.webp",
+        "audio": "/audio/playground.mp3"
+      },
+      {
+        "id": "fun_run",
+        "angielski": "run",
+        "polski": "biegać",
+        "obrazek": "/images/words/run.webp",
+        "audio": "/audio/run.mp3"
+      },
+      {
+        "id": "fun_sing",
+        "angielski": "sing",
+        "polski": "śpiewać",
+        "obrazek": "/images/words/sing.webp",
+        "audio": "/audio/sing.mp3"
+      },
+      {
+        "id": "fun_swim",
+        "angielski": "swim",
+        "polski": "pływać",
+        "obrazek": "/images/words/swim.webp",
+        "audio": "/audio/swim.mp3"
+      },
+      {
+        "id": "fun_table_tennis",
+        "angielski": "table tennis",
+        "polski": "tenis stołowy",
+        "obrazek": "/images/words/table_tennis.webp",
+        "audio": "/audio/table_tennis.mp3"
+      },
+      {
+        "id": "fun_teddy_bear",
+        "angielski": "teddy bear",
+        "polski": "miś pluszowy",
+        "obrazek": "/images/words/teddy_bear.webp",
+        "audio": "/audio/teddy_bear.mp3"
+      },
+      {
+        "id": "fun_tennis",
+        "angielski": "tennis",
+        "polski": "tenis",
+        "obrazek": "/images/words/tennis.webp",
+        "audio": "/audio/tennis.mp3"
+      },
+      {
+        "id": "fun_throw",
+        "angielski": "throw",
+        "polski": "rzucać",
+        "obrazek": "/images/words/throw.webp",
+        "audio": "/audio/throw.mp3"
+      },
+      {
+        "id": "fun_toys",
+        "angielski": "toys",
+        "polski": "zabawki",
+        "obrazek": "/images/words/toys.webp",
+        "audio": "/audio/toys.mp3"
+      },
+      {
+        "id": "fun_volleyball",
+        "angielski": "volleyball",
+        "polski": "siatkówka",
+        "obrazek": "/images/words/volleyball.webp",
+        "audio": "/audio/volleyball.mp3"
+      }
+    ]
+  },
+  {
+    "slug": "zwierzeta-po-angielsku-dla-dzieci",
+    "nazwa": "zwierzęta",
+    "tytul": "Zwierzęta po angielsku dla dzieci",
+    "obrazek": "/images/categories/zoo.webp",
+    "naglowek": "Poznaj świat zwierząt! Angielskie nazwy ssaków, ptaków, owadów i innych stworzeń z różnych zakątków globu.",
+    "opis": "Witajcie w niezwykle bogatej i fascynującej kategorii \"Zwierzęta\"! To tutaj mali odkrywcy wyruszą w ekscytującą podróż po królestwie zwierząt, poznając ich angielskie nazwy. Nasz interaktywny słownik obrazkowy Mówiś prezentuje szeroką gamę stworzeń – od ssaków i ptaków, przez owady, aż po mieszkańców wód. Dzięki kolorowym ilustracjom i wyraźnym nagraniom, nauka zwierząt po angielsku dla dzieci staje się radosną przygodą, a opanowanie poprawnej wymowy zwierząt po angielsku jest teraz bardzo proste.\nW tej wszechstronnej kategorii znajdziecie nazwy zwierząt po angielsku z najróżniejszych środowisk. Odkryjecie tu zarówno te dobrze znane, jak zwierzęta domowe po angielsku (domestic animals) i zwierzęta na farmie po angielsku (farm animals). Czekają tu także mieszkańcy lasów – leśne zwierzęta po angielsku (forest animals) – oraz egzotyczne stworzenia z najdalszych zakątków globu, czyli dzikie zwierzęta po angielsku (wild animals). Przygotowaliśmy zarówno podstawowe zwierzęta po angielsku, idealne dla najmłodszych, jak i te mniej znane, które z pewnością zaintrygują starsze dzieci.\nPoznawanie słówek po angielsku o zwierzętach to nie tylko wspaniała zabawa, ale także ważny element edukacji językowej i przyrodniczej. Dzieci dowiedzą się, jak nazywają się ich ulubieńcy, a być może odkryją też zupełnie nowe gatunki. Zachęcamy do wspólnego odkrywania tej niezwykłej kolekcji i poszerzania wiedzy o świecie fauny. Z Mówiś cały świat zwierząt po angielsku jest na wyciągnięcie ręki!",
+    "slowa": [
+      {
+        "id": "animals_animal",
+        "angielski": "animal",
+        "polski": "zwierzę",
+        "obrazek": "/images/words/animal.webp",
+        "audio": "/audio/animal.mp3"
+      },
+      {
+        "id": "animals_ant",
+        "angielski": "ant",
+        "polski": "mrówka",
+        "obrazek": "/images/words/ant.webp",
+        "audio": "/audio/ant.mp3"
+      },
+      {
+        "id": "animals_bear",
+        "angielski": "bear",
+        "polski": "niedźwiedź",
+        "obrazek": "/images/words/bear.webp",
+        "audio": "/audio/bear.mp3"
+      },
+      {
+        "id": "animals_bee",
+        "angielski": "bee",
+        "polski": "pszcoła",
+        "obrazek": "/images/words/bee.webp",
+        "audio": "/audio/bee.mp3"
+      },
+      {
+        "id": "animals_bird",
+        "angielski": "bird",
+        "polski": "ptak",
+        "obrazek": "/images/words/bird.webp",
+        "audio": "/audio/bird.mp3"
+      },
+      {
+        "id": "animals_boar",
+        "angielski": "boar",
+        "polski": "dzik",
+        "obrazek": "/images/words/boar.webp",
+        "audio": "/audio/boar.mp3"
+      },
+      {
+        "id": "animals_butterfly",
+        "angielski": "butterfly",
+        "polski": "motyl",
+        "obrazek": "/images/words/butterfly.webp",
+        "audio": "/audio/butterfly.mp3"
+      },
+      {
+        "id": "animals_camel",
+        "angielski": "camel",
+        "polski": "wielbłąd",
+        "obrazek": "/images/words/camel.webp",
+        "audio": "/audio/camel.mp3"
+      },
+      {
+        "id": "animals_cat",
+        "angielski": "cat",
+        "polski": "kot",
+        "obrazek": "/images/words/cat.webp",
+        "audio": "/audio/cat.mp3"
+      },
+      {
+        "id": "animals_caterpillar",
+        "angielski": "caterpillar",
+        "polski": "gąsienica",
+        "obrazek": "/images/words/caterpillar.webp",
+        "audio": "/audio/caterpillar.mp3"
+      },
+      {
+        "id": "animals_chicken",
+        "angielski": "chicken",
+        "polski": "kurczak",
+        "obrazek": "/images/words/chicken_village.webp",
+        "audio": "/audio/chicken.mp3"
+      },
+      {
+        "id": "animals_cow",
+        "angielski": "cow",
+        "polski": "krowa",
+        "obrazek": "/images/words/cow.webp",
+        "audio": "/audio/cow.mp3"
+      },
+      {
+        "id": "animals_crocodile",
+        "angielski": "crocodile",
+        "polski": "krokodyl",
+        "obrazek": "/images/words/crocodile.webp",
+        "audio": "/audio/crocodile.mp3"
+      },
+      {
+        "id": "animals_deer",
+        "angielski": "deer",
+        "polski": "jeleń",
+        "obrazek": "/images/words/deer.webp",
+        "audio": "/audio/deer.mp3"
+      },
+      {
+        "id": "animals_dolphin",
+        "angielski": "dolphin",
+        "polski": "delfin",
+        "obrazek": "/images/words/dolphin.webp",
+        "audio": "/audio/dolphin.mp3"
+      },
+      {
+        "id": "animals_dog",
+        "angielski": "dog",
+        "polski": "pies",
+        "obrazek": "/images/words/dog.webp",
+        "audio": "/audio/dog.mp3"
+      },
+      {
+        "id": "animals_donkey",
+        "angielski": "donkey",
+        "polski": "osioł",
+        "obrazek": "/images/words/donkey.webp",
+        "audio": "/audio/donkey.mp3"
+      },
+      {
+        "id": "animals_duck",
+        "angielski": "duck",
+        "polski": "kaczka",
+        "obrazek": "/images/words/duck.webp",
+        "audio": "/audio/duck.mp3"
+      },
+      {
+        "id": "animals_elephant",
+        "angielski": "elephant",
+        "polski": "słoń",
+        "obrazek": "/images/words/elephant.webp",
+        "audio": "/audio/elephant.mp3"
+      },
+      {
+        "id": "animals_fish",
+        "angielski": "fish",
+        "polski": "ryba",
+        "obrazek": "/images/words/fish_zoo.webp",
+        "audio": "/audio/fish.mp3"
+      },
+      {
+        "id": "animals_fly",
+        "angielski": "fly",
+        "polski": "mucha",
+        "obrazek": "/images/words/fly.webp",
+        "audio": "/audio/fly.mp3"
+      },
+      {
+        "id": "animals_fox",
+        "angielski": "fox",
+        "polski": "lis",
+        "obrazek": "/images/words/fox.webp",
+        "audio": "/audio/fox.mp3"
+      },
+      {
+        "id": "animals_frog",
+        "angielski": "frog",
+        "polski": "żaba",
+        "obrazek": "/images/words/frog.webp",
+        "audio": "/audio/frog.mp3"
+      },
+      {
+        "id": "animals_giraffe",
+        "angielski": "giraffe",
+        "polski": "żyrafa",
+        "obrazek": "/images/words/giraffe.webp",
+        "audio": "/audio/giraffe.mp3"
+      },
+      {
+        "id": "animals_goat",
+        "angielski": "goat",
+        "polski": "koza",
+        "obrazek": "/images/words/goat.webp",
+        "audio": "/audio/goat.mp3"
+      },
+      {
+        "id": "animals_goose",
+        "angielski": "goose",
+        "polski": "gęś",
+        "obrazek": "/images/words/goose.webp",
+        "audio": "/audio/goose.mp3"
+      },
+      {
+        "id": "animals_gorilla",
+        "angielski": "gorilla",
+        "polski": "goryl",
+        "obrazek": "/images/words/gorilla.webp",
+        "audio": "/audio/gorilla.mp3"
+      },
+      {
+        "id": "animals_hedgehog",
+        "angielski": "hedgehog",
+        "polski": "jeż",
+        "obrazek": "/images/words/hedgehog.webp",
+        "audio": "/audio/hedgehog.mp3"
+      },
+      {
+        "id": "animals_hippo",
+        "angielski": "hippo",
+        "polski": "hipopotam",
+        "obrazek": "/images/words/hippo.webp",
+        "audio": "/audio/hippo.mp3"
+      },
+      {
+        "id": "animals_horse",
+        "angielski": "horse",
+        "polski": "koń",
+        "obrazek": "/images/words/horse.webp",
+        "audio": "/audio/horse.mp3"
+      },
+      {
+        "id": "animals_kangaroo",
+        "angielski": "kangaroo",
+        "polski": "kangur",
+        "obrazek": "/images/words/kangaroo.webp",
+        "audio": "/audio/kangaroo.mp3"
+      },
+      {
+        "id": "animals_ladybird",
+        "angielski": "ladybird",
+        "polski": "biedronka",
+        "obrazek": "/images/words/ladybird.webp",
+        "audio": "/audio/ladybird.mp3"
+      },
+      {
+        "id": "animals_lion",
+        "angielski": "lion",
+        "polski": "lew",
+        "obrazek": "/images/words/lion.webp",
+        "audio": "/audio/lion.mp3"
+      },
+      {
+        "id": "animals_lizard",
+        "angielski": "lizard",
+        "polski": "jaszczurka",
+        "obrazek": "/images/words/lizard.webp",
+        "audio": "/audio/lizard.mp3"
+      },
+      {
+        "id": "animals_monkey",
+        "angielski": "monkey",
+        "polski": "małpa",
+        "obrazek": "/images/words/monkey.webp",
+        "audio": "/audio/monkey.mp3"
+      },
+      {
+        "id": "animals_mouse",
+        "angielski": "mouse",
+        "polski": "mysz",
+        "obrazek": "/images/words/mouse.webp",
+        "audio": "/audio/mouse.mp3"
+      },
+      {
+        "id": "animals_owl",
+        "angielski": "owl",
+        "polski": "sowa",
+        "obrazek": "/images/words/owl.webp",
+        "audio": "/audio/owl.mp3"
+      },
+      {
+        "id": "animals_panda",
+        "angielski": "panda",
+        "polski": "panda",
+        "obrazek": "/images/words/panda.webp",
+        "audio": "/audio/panda.mp3"
+      },
+      {
+        "id": "animals_parrot",
+        "angielski": "parrot",
+        "polski": "papuga",
+        "obrazek": "/images/words/parrot.webp",
+        "audio": "/audio/parrot.mp3"
+      },
+      {
+        "id": "animals_penguin",
+        "angielski": "penguin",
+        "polski": "pingwin",
+        "obrazek": "/images/words/penguin.webp",
+        "audio": "/audio/penguin.mp3"
+      },
+      {
+        "id": "animals_pig",
+        "angielski": "pig",
+        "polski": "świnia",
+        "obrazek": "/images/words/pig.webp",
+        "audio": "/audio/pig.mp3"
+      },
+      {
+        "id": "animals_rabbit",
+        "angielski": "rabbit",
+        "polski": "królik",
+        "obrazek": "/images/words/rabbit.webp",
+        "audio": "/audio/rabbit.mp3"
+      },
+      {
+        "id": "animals_rooster",
+        "angielski": "rooster",
+        "polski": "kogut",
+        "obrazek": "/images/words/rooster.webp",
+        "audio": "/audio/rooster.mp3"
+      },
+      {
+        "id": "animals_shark",
+        "angielski": "shark",
+        "polski": "rekin",
+        "obrazek": "/images/words/shark.webp",
+        "audio": "/audio/shark.mp3"
+      },
+      {
+        "id": "animals_sheep",
+        "angielski": "sheep",
+        "polski": "owca",
+        "obrazek": "/images/words/sheep.webp",
+        "audio": "/audio/sheep.mp3"
+      },
+      {
+        "id": "animals_snail",
+        "angielski": "snail",
+        "polski": "ślimak",
+        "obrazek": "/images/words/snail.webp",
+        "audio": "/audio/snail.mp3"
+      },
+      {
+        "id": "animals_snake",
+        "angielski": "snake",
+        "polski": "wąż",
+        "obrazek": "/images/words/snake.webp",
+        "audio": "/audio/snake.mp3"
+      },
+      {
+        "id": "animals_spider",
+        "angielski": "spider",
+        "polski": "pająk",
+        "obrazek": "/images/words/spider.webp",
+        "audio": "/audio/spider.mp3"
+      },
+      {
+        "id": "animals_squirrel",
+        "angielski": "squirrel",
+        "polski": "wiewiórka",
+        "obrazek": "/images/words/squirrel.webp",
+        "audio": "/audio/squirrel.mp3"
+      },
+      {
+        "id": "animals_tiger",
+        "angielski": "tiger",
+        "polski": "tygrys",
+        "obrazek": "/images/words/tiger.webp",
+        "audio": "/audio/tiger.mp3"
+      },
+      {
+        "id": "animals_turkey",
+        "angielski": "turkey",
+        "polski": "indyk",
+        "obrazek": "/images/words/turkey.webp",
+        "audio": "/audio/turkey.mp3"
+      },
+      {
+        "id": "animals_turtle",
+        "angielski": "turtle",
+        "polski": "żółw",
+        "obrazek": "/images/words/turtle.webp",
+        "audio": "/audio/turtle.mp3"
+      },
+      {
+        "id": "animals_wolf",
+        "angielski": "wolf",
+        "polski": "wilk",
+        "obrazek": "/images/words/wolf.webp",
+        "audio": "/audio/wolf.mp3"
+      },
+      {
+        "id": "animals_zebra",
+        "angielski": "zebra",
+        "polski": "zebra",
+        "obrazek": "/images/words/zebra.webp",
+        "audio": "/audio/zebra.mp3"
+      }
+    ]
+  }
+]

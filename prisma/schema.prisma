@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "mysql"
+}
+
+model Kategoria {
+  slug      String  @id
+  nazwa     String
+  tytul     String
+  obrazek   String
+  kolejnosc Int
+  naglowek  String  @db.Text
+  opis      String  @db.Text
+  slowa     Slowo[]
+}
+
+model Slowo {
+  id            String    @id
+  angielski     String
+  polski        String
+  obrazek       String
+  audio         String
+  kolejnosc     Int
+  kategoriaSlug String
+  kategoria     Kategoria @relation(fields: [kategoriaSlug], references: [slug])
+}
