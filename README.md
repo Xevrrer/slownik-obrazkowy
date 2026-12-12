@@ -2,9 +2,7 @@
 
 [Otwórz słownik](https://mowis-5lu9gf.128.140.127.9.sslip.io) · [Quiz o kolorach](https://mowis-5lu9gf.128.140.127.9.sslip.io/slownik/kolory-po-angielsku) · [Panel administratora](https://mowis-5lu9gf.128.140.127.9.sslip.io/admin)
 
-Jesteśmy współtwórcami edukacyjnej wersji słownika Mówiś. Przenieśliśmy widoki do komponentów React, połączyliśmy je z własnym API i bazą MySQL oraz dodaliśmy quiz i panel administratora.
-
-Projekt jest forkiem frontendu Mówiś. Za zgodą autora wykorzystaliśmy układ strony, style, logo, ilustracje, nagrania i treści słownika.
+Słownik stworzyliśmy we dwójkę. Jeden z nas odpowiadał za frontend, a drugi za backend.
 
 Słownik zawiera 517 słówek w 19 kategoriach. Kliknięcie obrazka odtwarza angielską wymowę. Przeglądarka zapamiętuje odsłuchane słowa w `localStorage`.
 

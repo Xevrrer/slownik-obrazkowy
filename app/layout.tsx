@@ -25,7 +25,7 @@ export default function Layout({ children }: { children: ReactNode }) {
           {children}
         </main>
         <footer className="text-center text-primary py-8 px-4">
-          <p>© Mówiś · Współtworzymy wersję edukacyjną słownika</p>
+          <p>© Mówiś · Projekt stworzyliśmy we dwójkę, dzieląc się pracą nad frontendem i backendem.</p>
           <a href="/admin">Panel administratora</a>
           <span aria-hidden="true"> · </span>
           <a href="https://github.com/Xevrrer/slownik-obrazkowy">Kod na GitHubie</a>
